@@ -15,3 +15,4 @@ agregados para facilitar su uso en clase.
 • Guías pedagógicas, actividades, tutoriales, modelos de clase,
 ejercitación, etc.
 
+Recomendamos explorar la totalidad de la wiki y sus distintos temas antes de comenzar a utilizar esta solución.
