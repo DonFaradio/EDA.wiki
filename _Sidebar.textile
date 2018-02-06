@@ -14,7 +14,7 @@
 # "Snap4Arduino":https://github.com/DonFaradio/EDA/wiki/Snap4Arduino
 # "IDE Arduino":https://github.com/DonFaradio/EDA/wiki/IDEArduino
 # "Firmata":https://github.com/DonFaradio/EDA/wiki/Firmata
-/* # "Puredata":https://github.com/DonFaradio/EDA/wiki/Puredata */
+# "Puredata":https://github.com/DonFaradio/EDA/wiki/Puredata
 
 *Courseware*
 # "Actividades":https://github.com/DonFaradio/EDA/wiki/Actividades
