@@ -1,6 +1,6 @@
 *"Principal":https://github.com/DonFaradio/EDA/wiki/*
 
-*"Introducción":https://github.com/DonFaradio/EDA/wiki/Introduccion*
+*Introducción*
 # "Qué es EDA?":https://github.com/DonFaradio/EDA/wiki/QueEsEDA
 # "Por qué EDA?":https://github.com/DonFaradio/EDA/wiki/PorQueEDA
 # "Licenciamiento":https://github.com/DonFaradio/EDA/wiki/PorQueEDA
