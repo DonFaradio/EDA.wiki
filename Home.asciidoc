@@ -10,9 +10,7 @@ Todos los componentes de EDA están licenciados bajo la GPLv3 de GNU, y disponib
 
 • Una interfaz central basada en Arduino Uno con un shield personalizado
 • Accesorios controlados por la interfaz (móviles, sensores, luces...)
-• Un entorno de desarrollo gráfico basado en Snap4arduino con
-agregados para facilitar su uso en clase.
-• Guías pedagógicas, actividades, tutoriales, modelos de clase,
-ejercitación, etc.
+• Un entorno de desarrollo gráfico basado en Snap4arduino.
+• Guías pedagógicas, actividades, tutoriales, modelos de clase, etc.
 
 Recomendamos explorar la totalidad de la wiki y sus distintos temas antes de comenzar a utilizar esta solución.
