@@ -1,21 +1,21 @@
 Principal
 
-Introducción
-1. Qué es EDA?
-2. Por qué EDA?
-3. Licenciamiento
+h1. Introducción
+# Qué es EDA?
+# Por qué EDA?
+# Licenciamiento
 
-Hardware
-1. Especificaciones técnicas
-2. Shield
-3. Accesorios
+h1. Hardware
+# Especificaciones técnicas
+# Shield
+# Accesorios
 
-Software
-1. Snap4Arduino
-2. IDE Arduino
-3. Firmata
-4. Puredata
+h1. Software
+# Snap4Arduino
+# IDE Arduino
+# Firmata
+# Puredata
 
 Courseware
-1. Actividades
-2. Notas docentes
+# Actividades
+# Notas docentes
