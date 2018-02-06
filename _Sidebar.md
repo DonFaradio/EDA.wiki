@@ -2,6 +2,7 @@ Principal
 
 "GitHub":https://github.com/ 
 
+
 h1. Introducción
 # Qué es EDA?
 # Por qué EDA?
