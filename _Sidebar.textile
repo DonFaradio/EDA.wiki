@@ -1,7 +1,4 @@
-Principal
-
-"GitHub":https://github.com/ 
-
+*"Principal":https://github.com/DonFaradio/EDA/wiki/*
 
 *"Introducción":https://github.com/DonFaradio/EDA/wiki/Introduccion*
 # "Qué es EDA?":https://github.com/DonFaradio/EDA/wiki/QueEsEDA
