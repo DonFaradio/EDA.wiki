@@ -1,4 +1,4 @@
-h1. ¡Bienvenidos a EDA!
+h1 ¡Bienvenidos a EDA!
 
 *¿Qué es EDA?*
 
