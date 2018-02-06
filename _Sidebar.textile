@@ -3,22 +3,22 @@ Principal
 "GitHub":https://github.com/ 
 
 
-*Introducción*
-# Qué es EDA?
-# Por qué EDA?
-# Licenciamiento
+*"Introducción":https://github.com/DonFaradio/EDA/wiki/Introduccion*
+# "Qué es EDA?":https://github.com/DonFaradio/EDA/wiki/QueEsEDA
+# "Por qué EDA?":https://github.com/DonFaradio/EDA/wiki/PorQueEDA
+# "Licenciamiento":https://github.com/DonFaradio/EDA/wiki/PorQueEDA
 
 *Hardware*
-# Especificaciones técnicas
-# Shield
-# Accesorios
+# "Especificaciones técnicas":https://github.com/DonFaradio/EDA/wiki/Especificaciones
+# "Shield":https://github.com/DonFaradio/EDA/wiki/Shield
+# "Accesorios":https://github.com/DonFaradio/EDA/wiki/Accesorios
 
 *Software*
-# Snap4Arduino
-# IDE Arduino
-# Firmata
-# Puredata
+# "Snap4Arduino":https://github.com/DonFaradio/EDA/wiki/Snap4Arduino
+# "IDE Arduino":https://github.com/DonFaradio/EDA/wiki/IDEArduino
+# "Firmata":https://github.com/DonFaradio/EDA/wiki/Firmata
+# "Puredata":https://github.com/DonFaradio/EDA/wiki/Puredata
 
 *Courseware*
-# Actividades
-# Notas docentes
+# "Actividades":https://github.com/DonFaradio/EDA/wiki/Actividades
+# "Notas docentes":https://github.com/DonFaradio/EDA/wiki/Guias
