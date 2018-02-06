@@ -1,5 +1,4 @@
-h1.
-¡Bienvenidos a la wiki de EDA!
+h1 ¡Bienvenidos a la wiki de EDA!
 
 h2.
 ¿Qué es EDA?
