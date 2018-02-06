@@ -3,7 +3,7 @@
 *Introducción*
 # "Qué es EDA?":https://github.com/DonFaradio/EDA/wiki/QueEsEDA
 # "Por qué EDA?":https://github.com/DonFaradio/EDA/wiki/PorQueEDA
-# "Licenciamiento":https://github.com/DonFaradio/EDA/wiki/PorQueEDA
+# "Licenciamiento":https://github.com/DonFaradio/EDA/wiki/Licenciamiento
 
 *Hardware*
 # "Especificaciones técnicas":https://github.com/DonFaradio/EDA/wiki/Especificaciones
