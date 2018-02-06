@@ -1,3 +1,5 @@
+h1. ¡Bienvenidos a EDA!
+
 *¿Qué es EDA?*
 
 EDA es un sistema integral de ROBÓTICA EDUCATIVA, basado en software y hardware libre.
