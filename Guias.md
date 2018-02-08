@@ -5,7 +5,7 @@ En la actualidad estamos migrando nuestros contenidos pedagógicos de nuestra an
 
 [Consideraciones generales](https://drive.google.com/open?id=1qQ8P2JKc3_fDKfYAq-gqE7kUC6UNLk_mrICtP9GbxV0)
 
-[2](https://drive.google.com/open?id=1sLIfqsX9uyH8UNS-Pfao8iDby7LuZHkZ_HThUqfgxKU)
+[Tutoriales, Guías, Proyectos, Desafíos](https://drive.google.com/open?id=1sLIfqsX9uyH8UNS-Pfao8iDby7LuZHkZ_HThUqfgxKU)
 
 [3](https://drive.google.com/open?id=13rwHH-LCZN6f5mXF-LnhEXMXxTIH1_Ga6L5MpVPvvaM)
 
