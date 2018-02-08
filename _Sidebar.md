@@ -1,21 +1,22 @@
 **[Principal](https://github.com/DonFaradio/EDA/wiki/)**
 
-*Introducción*
-# "Qué es EDA?":https://github.com/DonFaradio/EDA/wiki/QueEsEDA
-# "Por qué EDA?":https://github.com/DonFaradio/EDA/wiki/PorQueEDA
-# "Licenciamiento":https://github.com/DonFaradio/EDA/wiki/Licenciamiento
+**Introducción**
 
-*Hardware*
-# "Especificaciones técnicas":https://github.com/DonFaradio/EDA/wiki/Especificaciones
-# "Shield":https://github.com/DonFaradio/EDA/wiki/Shield
-# "Accesorios":https://github.com/DonFaradio/EDA/wiki/Accesorios
+1. "Qué es EDA?":https://github.com/DonFaradio/EDA/wiki/QueEsEDA
+2. "Por qué EDA?":https://github.com/DonFaradio/EDA/wiki/PorQueEDA
+3. "Licenciamiento":https://github.com/DonFaradio/EDA/wiki/Licenciamiento
 
-*Software*
-# "Snap4Arduino":https://github.com/DonFaradio/EDA/wiki/Snap4Arduino
-# "IDE Arduino":https://github.com/DonFaradio/EDA/wiki/IDEArduino
-# "Firmata":https://github.com/DonFaradio/EDA/wiki/Firmata
-# "Puredata":https://github.com/DonFaradio/EDA/wiki/Puredata
+**Hardware**
+1. "Especificaciones técnicas":https://github.com/DonFaradio/EDA/wiki/Especificaciones
+2. "Shield":https://github.com/DonFaradio/EDA/wiki/Shield
+3. "Accesorios":https://github.com/DonFaradio/EDA/wiki/Accesorios
 
-*Courseware*
-# "Actividades":https://github.com/DonFaradio/EDA/wiki/Actividades
-# "Notas docentes":https://github.com/DonFaradio/EDA/wiki/Guias
+**Software**
+1. "Snap4Arduino":https://github.com/DonFaradio/EDA/wiki/Snap4Arduino
+2. "IDE Arduino":https://github.com/DonFaradio/EDA/wiki/IDEArduino
+3. "Firmata":https://github.com/DonFaradio/EDA/wiki/Firmata
+4. "Puredata":https://github.com/DonFaradio/EDA/wiki/Puredata
+
+**Courseware**
+1. "Actividades":https://github.com/DonFaradio/EDA/wiki/Actividades
+2. "Notas docentes":https://github.com/DonFaradio/EDA/wiki/Guias
