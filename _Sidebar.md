@@ -27,4 +27,3 @@
    3. [Modalidad de trabajo y posibles secuencias](https://drive.google.com/open?id=13rwHH-LCZN6f5mXF-LnhEXMXxTIH1_Ga6L5MpVPvvaM)
    4. [Posibles secuencias de Robótica en el aula](https://drive.google.com/open?id=1tsVpdwJ0Wf541ZdYPAEiq_DP3Khvc5dtaSylQFhj_rI)
    5. [Niveles de abordaje de la Robótica en la escuela](https://drive.google.com/open?id=1oxZQjHoBzzP_9sEZKcSfLanAJWnG0RnF_P_Wzp3amvY)
-   6. [Posibles secuencias de Robótica en el aula](https://drive.google.com/open?id=1XrmxAioj1KdWZ2OmSSiin3uGqeKYdSHV2nlUYSqteNE)
