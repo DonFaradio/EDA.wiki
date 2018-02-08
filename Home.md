@@ -1,6 +1,6 @@
-h1. ¡Bienvenidos a EDA!
+# ¡Bienvenidos a EDA!
 
-h2. ¿Qué es EDA?
+## ¿Qué es EDA?
 
 EDA es un sistema integral de ROBÓTICA EDUCATIVA, basado en software y hardware libre.
 
@@ -8,7 +8,7 @@ Está compuesto por un universo de productos y contenidos pedagógicos enfocados
 
 Todos los componentes de EDA están licenciados bajo la GPLv3 de GNU, y disponibles para descargar, utilizar y modificar bajo los términos de dicha licencia.
 
-h2. EDA contiene:
+## EDA contiene:
 
 * Una interfaz central basada en Arduino Uno con un shield personalizado
 * Accesorios controlados por la interfaz (móviles, sensores, luces...)
