@@ -15,4 +15,4 @@ Todos los componentes que constituyen EDA se encuentran bajo la licencia GPLv3 d
 * Un entorno de desarrollo gráfico basado en Snap4arduino.
 * Guías pedagógicas, actividades, tutoriales, modelos de clase, etc.
 
-Recomendamos explorar la de la wiki y sus distintos temas antes de comenzar a utilizar esta solución.
+En este momento aún estamos cargando contenidos relacionados en la presente wiki. Recomendamos visitar este sitio periódicamente para actualizaciones.
