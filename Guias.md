@@ -13,4 +13,4 @@ En la actualidad estamos migrando nuestros contenidos pedagógicos de nuestra an
 
 [Niveles de abordaje de la Robótica en la escuela](https://drive.google.com/open?id=1oxZQjHoBzzP_9sEZKcSfLanAJWnG0RnF_P_Wzp3amvY)
 
-[6](https://drive.google.com/open?id=1XrmxAioj1KdWZ2OmSSiin3uGqeKYdSHV2nlUYSqteNE)
+[Posibles secuencias de Robótica en el aula](https://drive.google.com/open?id=1XrmxAioj1KdWZ2OmSSiin3uGqeKYdSHV2nlUYSqteNE)
