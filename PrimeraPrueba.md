@@ -1,1 +1,0 @@
-[![Selectora con carrito hacia la izquierda](https://img.youtube.com/vi/WM5HYyIeevM/0.jpg)](https://www.youtube.com/watch?v=WM5HYyIeevM)
