@@ -3,7 +3,7 @@
 En la actualidad estamos migrando nuestros contenidos pedagógicos de nuestra antigua plataforma basada en Google Drive a el formato actual basado en wiki. Mientras tanto, es posible acceder a los viejos documentos relacionados:
 
 
-[1](https://drive.google.com/open?id=1qQ8P2JKc3_fDKfYAq-gqE7kUC6UNLk_mrICtP9GbxV0)
+[Consideraciones generales](https://drive.google.com/open?id=1qQ8P2JKc3_fDKfYAq-gqE7kUC6UNLk_mrICtP9GbxV0)
 
 [2](https://drive.google.com/open?id=1sLIfqsX9uyH8UNS-Pfao8iDby7LuZHkZ_HThUqfgxKU)
 
