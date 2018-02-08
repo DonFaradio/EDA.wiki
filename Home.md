@@ -17,4 +17,6 @@ Todos los componentes que constituyen EDA se encuentran bajo la licencia GPLv3 d
 
 En este momento aún estamos cargando contenidos relacionados en la presente wiki. Recomendamos visitar este sitio periódicamente para actualizaciones.
 
+![DON FARADIO](https://github.com/DonFaradio/EDA/blob/master/Imagenes/logo01_curvas-01.png)
+
 [Guardar un PDF de esta página](https://gitprint.com/wiki/DonFaradio/EDA/Home.md)
