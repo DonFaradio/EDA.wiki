@@ -7,7 +7,7 @@ En la actualidad estamos migrando nuestros contenidos pedagógicos de nuestra an
 
 [Tutoriales, Guías, Proyectos, Desafíos](https://drive.google.com/open?id=1sLIfqsX9uyH8UNS-Pfao8iDby7LuZHkZ_HThUqfgxKU)
 
-[3](https://drive.google.com/open?id=13rwHH-LCZN6f5mXF-LnhEXMXxTIH1_Ga6L5MpVPvvaM)
+[Modalidad de trabajo y posibles secuencias de Robótica en el aula](https://drive.google.com/open?id=13rwHH-LCZN6f5mXF-LnhEXMXxTIH1_Ga6L5MpVPvvaM)
 
 [4](https://drive.google.com/open?id=1tsVpdwJ0Wf541ZdYPAEiq_DP3Khvc5dtaSylQFhj_rI)
 
