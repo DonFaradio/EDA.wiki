@@ -11,3 +11,5 @@ iii. [Control manual de un LED](https://drive.google.com/open?id=1RKTRt-j29vFCNm
 iv. [Control manual de un Motor](https://drive.google.com/open?id=1lq1yv3q1KiAvsAg6uB8rhXY3Dtc-Ix4V)
 
 v. [Primer programa completo con EDA](https://drive.google.com/open?id=1kPGDdHJVYH7MsaujxMZ7xDsPfbKLs6Co)
+
+vi. [Control con sensores](https://drive.google.com/open?id=11YkKw7MEacOcFFUW1JjUSs-62PahyxRq)
