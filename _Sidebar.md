@@ -24,6 +24,7 @@
    4. [Control manual de un Motor](https://drive.google.com/open?id=1lq1yv3q1KiAvsAg6uB8rhXY3Dtc-Ix4V)
    5. [Primer programa completo con EDA](https://drive.google.com/open?id=1kPGDdHJVYH7MsaujxMZ7xDsPfbKLs6Co)
    6. [Control con sensores](https://drive.google.com/open?id=11YkKw7MEacOcFFUW1JjUSs-62PahyxRq)
+   7. [Luces titilantes](https://drive.google.com/open?id=1TPEDaBm7z0ZBsBoiDNGWhDaQTB0MvjaV)
 2. [Notas docentes](https://github.com/DonFaradio/EDA/wiki/Guias)
    1. [Consideraciones generales](https://drive.google.com/open?id=1qQ8P2JKc3_fDKfYAq-gqE7kUC6UNLk_mrICtP9GbxV0)
    2. [Tutoriales, Guías, Proyectos, Desafíos](https://drive.google.com/open?id=1sLIfqsX9uyH8UNS-Pfao8iDby7LuZHkZ_HThUqfgxKU)
