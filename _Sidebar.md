@@ -21,6 +21,8 @@
    1. [Inicio de S4A](https://drive.google.com/open?id=1C4fM6BTTiKs4TbnxCXCOeBRqMRYUNnzY)
    2. [Importar bloques](https://drive.google.com/open?id=1Bu82lbV5dWJYJdOfaRvegz7zbm00bnHp)
    3. [Control manual de un LED](https://drive.google.com/open?id=1RKTRt-j29vFCNmuyl-uUOQXpxTZRiVzM)
+   4. [Control manual de un Motor](https://drive.google.com/open?id=1lq1yv3q1KiAvsAg6uB8rhXY3Dtc-Ix4V)
+   5. [Primer programa completo con EDA](https://drive.google.com/open?id=1kPGDdHJVYH7MsaujxMZ7xDsPfbKLs6Co)
 2. [Notas docentes](https://github.com/DonFaradio/EDA/wiki/Guias)
    1. [Consideraciones generales](https://drive.google.com/open?id=1qQ8P2JKc3_fDKfYAq-gqE7kUC6UNLk_mrICtP9GbxV0)
    2. [Tutoriales, Guías, Proyectos, Desafíos](https://drive.google.com/open?id=1sLIfqsX9uyH8UNS-Pfao8iDby7LuZHkZ_HThUqfgxKU)
