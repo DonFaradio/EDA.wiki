@@ -13,3 +13,5 @@ iv. [Control manual de un Motor](https://drive.google.com/open?id=1lq1yv3q1KiAvs
 v. [Primer programa completo con EDA](https://drive.google.com/open?id=1kPGDdHJVYH7MsaujxMZ7xDsPfbKLs6Co)
 
 vi. [Control con sensores](https://drive.google.com/open?id=11YkKw7MEacOcFFUW1JjUSs-62PahyxRq)
+
+vii. [Luces titilantes](https://drive.google.com/open?id=1TPEDaBm7z0ZBsBoiDNGWhDaQTB0MvjaV)
