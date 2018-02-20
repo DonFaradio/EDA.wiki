@@ -28,4 +28,16 @@ con los cables y conectores de red tipo ethernet disponibles en el mercado.
 
 ### Conector RJ45
 
+
+| PIN |    SEÑAL    |
+|-----|------------:|
+|  1  | GND         |
+|  2  | Digital IN  |
+|  3  | Digital OUT |
+|  4  | Motor +     |
+|  5  | Analog IN   |
+|  6  | Motor -     |
+|  7  | Servo/PWM   |
+|  8  | VCC         |
+
 ### Tabla de asignaciones Conectores – Arduino
