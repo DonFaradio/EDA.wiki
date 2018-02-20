@@ -42,22 +42,25 @@ con los cables y conectores de red tipo ethernet disponibles en el mercado.
 
 ### Tabla de asignaciones Conectores – Arduino
 
-| Arduino | EDA           | S1 | S2 | S3 | S4 | E1 | E2 | E3 | E4 |
-|---------|---------------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| D0      | s/uso (RX)    |    |    |    |    |    |    |    |    |
-| D1      | s/uso (TX)    |    |    |    |    |    |    |    |    |
-| D2      | Digital IN 2  |    |    |    |    |    |    |    |    |
-| D3      | Digital IN 3  |    |    |    |    |    |    |    |    |
-| D4      | Servo/PWM 4   |    |    |    |    |    |    |    |    |
-| D5      | Motor 1 +     |    |    |    |    |    |    |    |    |
-| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
-| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
-| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
-| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
-| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
-| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
-| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
-| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
-| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
-| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
-| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
+| Arduino | EDA             | S1 | S2 | S3 | S4 | E1 | E2 | E3 | E4 |
+|---------|-----------------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| D0      | s/uso (RX)      |    |    |    |    |    |    |    |    |
+| D1      | s/uso (TX)      |    |    |    |    |    |    |    |    |
+| D2      | Digital IN 2    |  2 |    |  2 |    |    |    |    |    |
+| D3      | Digital IN 3    |    |  2 |    |  2 |    |    |    |    |
+| D4      | Servo/PWM 4     |  7 |    |  7 |    |  7 |    |  7 |    |
+| D5      | Motor 1 +       |  4 |  4 |    |    |  4 |  4 |    |    |
+| D6      | Motor 2 +       |    |    |  4 |  4 |    |    |  4 |  4 |
+| D7      | Motor 1 -       |  6 |  6 |    |    |  6 |  6 |    |    |
+| D8      | Motor 2 -       |    |    |  6 |  6 |    |    |  6 |  6 |
+| D9      | Servo/PWM 9     |    |  7 |    |  7 |    |  7 |    |  7 |
+| D10     | Digital OUT 10  |  3 |    |    |    |  3 |    |    |    |
+| D11     | Digital OUT 11  |    |  3 |    |    |    |  3 |    |    |
+| D12     | Digital OUT 12  |    |    |  3 |    |    |    |  3 |    |
+| D13     | Digital OUT 13  |    |    |    |  3 |    |    |    |  3 |
+| A0      | Analog IN 0     |  5 |    |    |    |  5 |    |    |    |
+| A1      | Analog IN 1     |    |  5 |    |    |    |  5 |    |    |
+| A2      | Analog IN 2     |    |    |  5 |    |    |    |  5 |    |
+| A3      | Analog IN 3     |    |    |    |  5 |    |    |    |  5 |
+| A4      | Analog IN 4     |    |    |    |    |  2 |    |  2 |    |
+| A5      | Analog IN 5     |    |    |    |    |    |  2 |    |  2 |
