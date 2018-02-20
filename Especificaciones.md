@@ -42,12 +42,22 @@ con los cables y conectores de red tipo ethernet disponibles en el mercado.
 
 ### Tabla de asignaciones Conectores – Arduino
 
-| Arduino | EDA        | S1 | S2 | S3 | S4 | E1 | E2 | E3 | E4 |
-|---------|------------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| D0      | s/uso (RX) |    |    |    |    |    |    |    |    |
-| D0      | s/uso (RX) |    |    |    |    |    |    |    |    |
-| D0      | s/uso (RX) |    |    |    |    |    |    |    |    |
-| D0      | s/uso (RX) |    |    |    |    |    |    |    |    |
-| D0      | s/uso (RX) |    |    |    |    |    |    |    |    |
-| D0      | s/uso (RX) |    |    |    |    |    |    |    |    |
-| D0      | s/uso (RX) |    |    |    |    |    |    |    |    |
+| Arduino | EDA           | S1 | S2 | S3 | S4 | E1 | E2 | E3 | E4 |
+|---------|---------------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| D0      | s/uso (RX)    |    |    |    |    |    |    |    |    |
+| D1      | s/uso (TX)    |    |    |    |    |    |    |    |    |
+| D2      | Digital IN 2  |    |    |    |    |    |    |    |    |
+| D3      | Digital IN 3  |    |    |    |    |    |    |    |    |
+| D4      | Servo/PWM 4   |    |    |    |    |    |    |    |    |
+| D5      | Motor 1 +     |    |    |    |    |    |    |    |    |
+| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
+| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
+| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
+| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
+| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
+| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
+| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
+| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
+| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
+| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
+| D6      | Motor 1 -     |    |    |    |    |    |    |    |    |
