@@ -36,8 +36,7 @@ A continuación encontraremos la disposición de entradas y salidas de EDA.
 
 ## ¿Dónde están los pines?
 
-Si uno desea realizar un proyecto utilizando las líneas de entrada salida analógicas y digitales, puede disponer de ellas ya que están presentes
-distribuidas entre los conectores RJ45 según la siguiente tablas.
+Si uno desea realizar un proyecto utilizando las líneas de entrada salida analógicas y digitales, puede disponer de ellas ya que están presentes distribuidas entre los conectores RJ45 según las siguientes tablas:
 
 | Entradas/Salidas Analógicas | Conectores y pines |
 |---------------------|-------------------:|
@@ -83,7 +82,5 @@ Distribución de las señales en las cajas RJ45
 Para conectar componentes como motores, LEDs, pulsadores, sensores, actuadores, etc. EDA utiliza cajas de instalación RJ45 como la mostrada en la imagen. Allí indica a qué pin de cable ethernet corresponde cada borne y la función o señal de los mismos.
 
 (insertar imagen caja RJ45)
-
-
 
 (documento original en [Google Drive](https://drive.google.com/drive/folders/1wcqcD8GU1iFBlDPcdIDM6Jt9FgfWZ0di))
