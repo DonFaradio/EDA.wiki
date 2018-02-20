@@ -64,4 +64,5 @@ con los cables y conectores de red tipo ethernet disponibles en el mercado.
 | A3      | Analog IN 3     |    |    |    |  5 |    |    |    |  5 |
 | A4      | Analog IN 4     |    |    |    |    |  2 |    |  2 |    |
 | A5      | Analog IN 5     |    |    |    |    |    |  2 |    |  2 |
+|---------|-----------------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | Arduino | EDA             | S1 | S2 | S3 | S4 | E1 | E2 | E3 | E4 |
