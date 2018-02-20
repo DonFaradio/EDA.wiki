@@ -41,3 +41,13 @@ con los cables y conectores de red tipo ethernet disponibles en el mercado.
 |  8  | VCC         |
 
 ### Tabla de asignaciones Conectores – Arduino
+
+| Arduino | EDA        | S1 | S2 | S3 | S4 | E1 | E2 | E3 | E4 |
+|---------|------------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| D0      | s/uso (RX) |    |    |    |    |    |    |    |    |
+| D0      | s/uso (RX) |    |    |    |    |    |    |    |    |
+| D0      | s/uso (RX) |    |    |    |    |    |    |    |    |
+| D0      | s/uso (RX) |    |    |    |    |    |    |    |    |
+| D0      | s/uso (RX) |    |    |    |    |    |    |    |    |
+| D0      | s/uso (RX) |    |    |    |    |    |    |    |    |
+| D0      | s/uso (RX) |    |    |    |    |    |    |    |    |
