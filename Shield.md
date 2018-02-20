@@ -77,7 +77,7 @@ Cabe aclarar que para que EDA funcione correctamente debemos tener en cuenta que
 
 (insertar imagen ficha RJ45)
 
-Distribución de las señales en las cajas RJ45
+## Distribución de las señales en las cajas RJ45
 
 Para conectar componentes como motores, LEDs, pulsadores, sensores, actuadores, etc. EDA utiliza cajas de instalación RJ45 como la mostrada en la imagen. Allí indica a qué pin de cable ethernet corresponde cada borne y la función o señal de los mismos.
 
