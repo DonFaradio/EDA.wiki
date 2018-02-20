@@ -17,6 +17,21 @@ En función de esto, la estructura general de la placa es la siguiente.
 
 ## Tabla de asignaciones de señales a las entradas y salidas de la EDA44
 
+La información detallada a continuación está basada en la norma ethernet EIA/TIA-568-B, que es la más utilizada en el ambiente de la informática y las comunicaciones. En caso de disponer de cables con la norma EIA/TIA-568-A, debemos convertir la información basándonos en la siguiente tabla:
+
+| Conector | 568B (EDA) | 568A (otros) |
+|----------|:----------:|:------------:|
+| 1 | Blanco/Naranja | Blanco/Verde |
+| 2 | Naranja | Verde |
+| 3 | Blanco/Verde | Blanco/Naranja |
+| 4 | Azul | Azul |
+| 5 | Blanco/Azul | Blanco/Azul |
+| 6 | Verde | Naranja |
+| 7 | Blanco/Marrón | Blanco/Marrón |
+| 8 | Marron | Marrón |
+
+A continuación encontraremos la disposición de entradas y salidas de EDA.
+
 (tabla e imagen de entradas y de salidas)
 
 ## ¿Dónde están los pines?
@@ -33,25 +48,42 @@ distribuidas entre los conectores RJ45 según la siguiente tablas.
 | Analog 4 | Pin 2 E1 y E3 |
 | Analog 4 | Pin 2 E2 y E4 |
 
-| Alimentación | Conectores y pines |
-|---------------------|-------------------:|
-| 5 Vcc | Pin 8 en todos los conectores |
-| GND | Pin 1 en todos los conectores |
-
 | Entradas/Salidas Digitales | Conectores y pines |
 |---------------------|-------------------:|
 | Digital 0 | Sin uso (RX de Arduino) |
 | Digital 1 | Sin uso (TX de Arduino) |
 | Digital 2 | Pin 2 S1 y S3 |
-| Digital 2 | Pin 2 S1 y S3 |
-| Digital 2 | Pin 2 S1 y S3 |
-| Digital 2 | Pin 2 S1 y S3 |
-| Digital 2 | Pin 2 S1 y S3 |
-| Digital 2 | Pin 2 S1 y S3 |
-| Digital 2 | Pin 2 S1 y S3 |
-| Digital 2 | Pin 2 S1 y S3 |
-| Digital 2 | Pin 2 S1 y S3 |
+| Digital 3 | Pin 2 S2 y S4 |
+| Digital 4 | Pin 7 E1 y E3; S1 y S3 |
+| Digital 5 | Pin 4 E1 y E2; S1 y S2 |
+| Digital 6 | Pin 4 E3 y E4; S3 y S4 |
+| Digital 7 | Pin 6 E1 y E2; S1 y S2 |
+| Digital 8 | Pin 6 E3 y E4; S3 y S4 |
+| Digital 9 | Pin 7 E2 y E4; S2 y S4 |
+| Digital 10 | Pin 3 S1 |
+| Digital 11 | Pin 3 S2 |
+| Digital 12 | Pin 3 S3 |
+| Digital 13 | Pin 3 S4 |
+
+| Alimentación | Conectores y pines |
+|---------------------|-------------------:|
+| 5 Vcc | Pin 8 en todos los conectores |
+| GND | Pin 1 en todos los conectores |
+
+## Distribución de las señales en los cables
+
+Para la utilización de EDA, decidimos aprovechar los cables UTP para redes informáticas disponibles en el mercado por la facilidad de conseguirlos y su bajo costo.
+
+Cabe aclarar que para que EDA funcione correctamente debemos tener en cuenta que hay que utilizar cables armados que tengan los 8 contactos cableados.
+
+(insertar imagen ficha RJ45)
+
+Distribución de las señales en las cajas RJ45
+
+Para conectar componentes como motores, LEDs, pulsadores, sensores, actuadores, etc. EDA utiliza cajas de instalación RJ45 como la mostrada en la imagen. Allí indica a qué pin de cable ethernet corresponde cada borne y la función o señal de los mismos.
+
+(insertar imagen caja RJ45)
 
 
 
-(documento original en (Google Drive)[https://drive.google.com/drive/folders/1wcqcD8GU1iFBlDPcdIDM6Jt9FgfWZ0di]
+(documento original en [Google Drive](https://drive.google.com/drive/folders/1wcqcD8GU1iFBlDPcdIDM6Jt9FgfWZ0di))
