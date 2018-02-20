@@ -14,4 +14,18 @@ El circuito tiene cuatro entradas y cuatro salidas del tipo RJ45, con una dispos
 
 La alimentación de la interfaz se puede realizar a través del conector USB del Arduino (en caso de no utilizar Puente H) o a través del conector Vin del Arduino con una fuente o batería de 9-12Vcc (en caso de utilizar Puente H).
 
+## Gabinete
+
+El gabinete es un diseño compuesto por tres pares de tapas de acrílico de 5mm que se ensamblan de manera encastrable, sin necesidad de tornillería.
+
+Las tapas de acrilico han sido producidas con el método de construcción de corte láser, sin embargo se provee una plantilla (en formato PDF) en escala 1:1 para imprimir y copiar las mismas en cualquier material y con herramientas hogareñas.
+
 ## Conectores
+
+Se estableció una norma de conectividad basada en conectores y cables de red del tipo
+ethernet, con fichas RJ-45 de 8 contactos. La norma detallada es eléctricamente compatible
+con los cables y conectores de red tipo ethernet disponibles en el mercado.
+
+### Conector RJ45
+
+### Tabla de asignaciones Conectores – Arduino
