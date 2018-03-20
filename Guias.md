@@ -1,6 +1,6 @@
 # Notas docentes
 
-En la actualidad estamos migrando los contenidos pedagógicos de nuestra antigua plataforma basada en Google Drive al formato actual basado en wiki. Mientras tanto, es posible acceder a los viejos relacionados:
+En la actualidad estamos migrando los contenidos pedagógicos de nuestra antigua plataforma basada en Google Drive al formato actual basado en wiki. Mientras tanto, es posible acceder a los documentos aquí:
 
 
 [Consideraciones generales](https://drive.google.com/open?id=1qQ8P2JKc3_fDKfYAq-gqE7kUC6UNLk_mrICtP9GbxV0)
