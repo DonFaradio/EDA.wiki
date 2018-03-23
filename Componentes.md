@@ -60,7 +60,7 @@ Por ejemplo:
 
 A continuación podemos apreciar el ejemplo de un **sistema** estación de peaje que integra, como **dispositivos**, un vehículo (basado en un **componente** motor), una barrera (basada en un servo), una luz roja, una verde, y dos sensores magnéticos.
 
-<p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/SIST_peaje1.jpg" height="250"/></p><p align=center> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/SIST_peaje2.jpg" height="250"/></p>
+<p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/SIST_peaje1.jpg" width="350"/></p><p align=center> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/SIST_peaje2.jpg" width="350"/></p>
 
 Uno de los sensores tiene por función detectar la llegada del vehículo a la barrera (situación que se ilustra en la primer foto) y el otro, la de detectar el pasaje completo del vehículo por la barrera lo que se puede observar en la segunda.
 
