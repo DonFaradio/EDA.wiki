@@ -58,11 +58,11 @@ Por ejemplo:
 * Paso a nivel (barrera, semáforo y sonido)
 * Juego de un parque de diversiones (calesita, molinete, luces).
 
-A continuación podemos apreciar el ejemplo de un **sistema** estación de peaje que integra, como **dispositivos**, un vehículo (basado en un **componente** motor), una barrera (basada en un servo), una luz roja, una verde, y dos sensores magnéticos.
+A continuación podemos apreciar el ejemplo de un **sistema** estación de peaje que integra, como **dispositivos**, un vehículo (basado en un **componente** motor), una barrera (basada en un **componente** servo), un LED rojo, uno verde, y dos sensores magnéticos.
 
 <p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/SIST_peaje1.jpg" width="350"/></p><p align=center> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/SIST_peaje2.jpg" width="350"/></p>
 
-Uno de los sensores tiene por función detectar la llegada del vehículo a la barrera (situación que se ilustra en la primer foto) y el otro, la de detectar el pasaje completo del vehículo por la barrera lo que se puede observar en la segunda.
+Uno de los sensores tiene por función detectar la llegada del vehículo a la barrera (situación que se ilustra en la primera foto) y el otro, la de detectar el pasaje completo del vehículo por la barrera lo que se puede observar en la segunda.
 
 Para facilitar la detección de estos eventos por parte de los **componentes** sensores, se ha incluido en el **dispositivo** vehículo un imán más potente que los convencionales que suelen utilizarse con los sensores magnéticos.
 
