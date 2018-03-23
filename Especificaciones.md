@@ -12,7 +12,7 @@ El circuito impreso es un diseño de dos capas, fabricado en un proveedor de PCB
 
 Completamente ensamblado cumple la función de “shield” de la placa Arduino, y permite agregar un opcional de Puente H para manejar motores de mayor consumo. En caso de no ser necesaria, puede anularse dicha funcionalidad por medio de jumpers.
 
-![PCB_2](https://github.com/DonFaradio/EDA/blob/master/Imagenes/PCB_2.jpg)
+![PCB_3](https://github.com/DonFaradio/EDA/blob/master/Imagenes/PCB_2.jpg)
 
 El circuito tiene cuatro entradas y cuatro salidas del tipo RJ45, con una disposición de contactos detallada en la sección “Conectores” de este documento.
 
