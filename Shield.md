@@ -13,7 +13,8 @@ Si bien la distribución de entradas y salidas está organizada para utilizar la
 En función de esto, la estructura general de la placa es la siguiente.
 
 (diagrama de bloques EDA)
-(diagrama puente H)
+
+![Pinout Puente H](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Pinout_Puente_H.svg)
 
 ## Tabla de asignaciones de señales a las entradas y salidas de la EDA44
 
@@ -81,6 +82,6 @@ Cabe aclarar que para que EDA funcione correctamente debemos tener en cuenta que
 
 Para conectar componentes como motores, LEDs, pulsadores, sensores, actuadores, etc. EDA utiliza cajas de instalación RJ45 como la mostrada en la imagen. Allí indica a qué pin de cable ethernet corresponde cada borne y la función o señal de los mismos.
 
-(insertar imagen caja RJ45)
+![Pinout Caja RJ45](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Pinout_Caja.png)
 
 (documento original en [Google Drive](https://drive.google.com/drive/folders/1wcqcD8GU1iFBlDPcdIDM6Jt9FgfWZ0di))
