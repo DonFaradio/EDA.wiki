@@ -44,7 +44,7 @@ A continuación encontraremos la disposición de entradas y salidas de EDA.
 
 Si uno desea realizar un proyecto utilizando las líneas de entrada salida analógicas y digitales, puede disponer de ellas ya que están presentes distribuidas entre los conectores RJ45 según las siguientes tablas:
 
-| Entradas/Salidas Analógicas | Ficha RJ45 | Puerto EDA |
+| Entradas/Salidas Analógicas | Ficha RJ45 | Puertos EDA |
 |---------------------|--------------------|-----------:|
 | Analog 0 | Pin 5 | S1 |
 | Analog 1 | Pin 5 | S2 |
@@ -53,7 +53,7 @@ Si uno desea realizar un proyecto utilizando las líneas de entrada salida anal�
 | Analog 4 | Pin 2 | E1 y E3 |
 | Analog 4 | Pin 2 | E2 y E4 |
 
-| Entradas/Salidas Digitales | Ficha RJ45 | Puerto EDA |
+| Entradas/Salidas Digitales | Ficha RJ45 | Puertos EDA |
 |---------------------|-------------------|-----------:|
 | Digital 0 | Sin uso | (RX de Arduino) |
 | Digital 1 | Sin uso | (TX de Arduino) |
@@ -70,7 +70,7 @@ Si uno desea realizar un proyecto utilizando las líneas de entrada salida anal�
 | Digital 12 | Pin 3 | S3 |
 | Digital 13 | Pin 3 | S4 |
 
-| Entradas/Salidas Digitales | Ficha RJ45 | Puerto EDA |
+| Entradas/Salidas Digitales | Ficha RJ45 | Puertos EDA |
 |---------------------|-------------------|-----------:|
 | 5 Vcc | Pin 8 | todos los conectores |
 | GND | Pin 1 | todos los conectores |
