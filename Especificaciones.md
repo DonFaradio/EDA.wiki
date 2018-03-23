@@ -14,7 +14,7 @@ El circuito impreso es un diseño de dos capas. Completamente ensamblado cumple 
 
 El circuito tiene cuatro entradas y cuatro salidas del tipo RJ45, con una disposición de contactos detallada en la sección “Conectores” de este documento.
 
-La alimentación de la interfaz se puede realizar a través del conector USB del Arduino (en caso de no utilizar Puente H) o a través del conector Vin del Arduino con una fuente o batería de 9-12Vcc (en caso de utilizar Puente H).
+La alimentación de la interfaz se puede realizar a través del conector USB del Arduino (en caso de no utilizar Puente H) o con una fuente o batería de 9-12Vcc (en caso de utilizar Puente H).
 
 ## Gabinete
 
