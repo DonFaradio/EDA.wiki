@@ -13,5 +13,3 @@ En la actualidad estamos migrando los contenidos pedagógicos de nuestra antigua
 
 [Niveles de abordaje de la Robótica en la escuela](https://drive.google.com/open?id=1oxZQjHoBzzP_9sEZKcSfLanAJWnG0RnF_P_Wzp3amvY)
 
-[Niveles de integración de los sistemas](https://docs.google.com/document/d/1O0vhoPhmkNxHaGgYgEmTk1EPrPFSz9QgKjISV5T2Foc/edit?usp=sharing)
-
