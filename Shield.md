@@ -14,6 +14,8 @@ En función de esto, la estructura general de la placa es la siguiente.
 
 (diagrama de bloques EDA)
 
+El puente H, a su vez, interviene en EDA en la siguiente manera:
+
 ![Pinout Puente H](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Pinout_Puente_H.svg)
 
 ## Tabla de asignaciones de señales a las entradas y salidas de la EDA44
@@ -31,9 +33,12 @@ La información detallada a continuación está basada en la norma ethernet EIA/
 | 7 | Blanco/Marrón | Blanco/Marrón |
 | 8 | Marron | Marrón |
 
+![TIA568B](https://github.com/DonFaradio/EDA/blob/master/Imagenes/TIA568B.png) 
+![TIA568A](https://github.com/DonFaradio/EDA/blob/master/Imagenes/TIA568A.png)
+
 A continuación encontraremos la disposición de entradas y salidas de EDA.
 
-(tabla e imagen de entradas y de salidas)
+![Pinout entradas](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Pinout_Entradas.png)
 
 ## ¿Dónde están los pines?
 
@@ -76,12 +81,18 @@ Para la utilización de EDA, decidimos aprovechar los cables UTP para redes info
 
 Cabe aclarar que para que EDA funcione correctamente debemos tener en cuenta que hay que utilizar cables armados que tengan los 8 contactos cableados.
 
-(insertar imagen ficha RJ45)
-
 ## Distribución de las señales en las cajas RJ45
 
 Para conectar componentes como motores, LEDs, pulsadores, sensores, actuadores, etc. EDA utiliza cajas de instalación RJ45 como la mostrada en la imagen. Allí indica a qué pin de cable ethernet corresponde cada borne y la función o señal de los mismos.
 
 ![Pinout Caja RJ45](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Pinout_Caja.png)
+
+Por ejemplo, si conectásemos un LED simple a la primer salida de EDA, de la siguiente manera:
+
+![Ejemplo LED](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Ejemplo_LED.png)
+
+Estaríamos realizando el siguiente circuito:
+
+![Pinout LED](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Pinout_LED.png)
 
 (documento original en [Google Drive](https://drive.google.com/drive/folders/1wcqcD8GU1iFBlDPcdIDM6Jt9FgfWZ0di))
