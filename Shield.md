@@ -44,36 +44,36 @@ A continuación encontraremos la disposición de entradas y salidas de EDA.
 
 Si uno desea realizar un proyecto utilizando las líneas de entrada salida analógicas y digitales, puede disponer de ellas ya que están presentes distribuidas entre los conectores RJ45 según las siguientes tablas:
 
-| Entradas/Salidas Analógicas | Conectores y pines |
-|---------------------|-------------------:|
-| Analog 0 | Pin 5 S1 |
-| Analog 1 | Pin 5 S2 |
-| Analog 2 | Pin 5 S3 |
-| Analog 3 | Pin 5 S4 |
-| Analog 4 | Pin 2 E1 y E3 |
-| Analog 4 | Pin 2 E2 y E4 |
+| Entradas/Salidas Analógicas | Ficha RJ45 | Puerto EDA |
+|---------------------|--------------------|-----------:|
+| Analog 0 | Pin 5 | S1 |
+| Analog 1 | Pin 5 | S2 |
+| Analog 2 | Pin 5 | S3 |
+| Analog 3 | Pin 5 | S4 |
+| Analog 4 | Pin 2 | E1 y E3 |
+| Analog 4 | Pin 2 | E2 y E4 |
 
-| Entradas/Salidas Digitales | Conectores y pines |
-|---------------------|-------------------:|
-| Digital 0 | Sin uso (RX de Arduino) |
-| Digital 1 | Sin uso (TX de Arduino) |
-| Digital 2 | Pin 2 S1 y S3 |
-| Digital 3 | Pin 2 S2 y S4 |
-| Digital 4 | Pin 7 E1 y E3; S1 y S3 |
-| Digital 5 | Pin 4 E1 y E2; S1 y S2 |
-| Digital 6 | Pin 4 E3 y E4; S3 y S4 |
-| Digital 7 | Pin 6 E1 y E2; S1 y S2 |
-| Digital 8 | Pin 6 E3 y E4; S3 y S4 |
-| Digital 9 | Pin 7 E2 y E4; S2 y S4 |
-| Digital 10 | Pin 3 S1 |
-| Digital 11 | Pin 3 S2 |
-| Digital 12 | Pin 3 S3 |
-| Digital 13 | Pin 3 S4 |
+| Entradas/Salidas Digitales | Ficha RJ45 | Puerto EDA |
+|---------------------|-------------------|-----------:|
+| Digital 0 | Sin uso | (RX de Arduino) |
+| Digital 1 | Sin uso | (TX de Arduino) |
+| Digital 2 | Pin 2 | S1 y S3 |
+| Digital 3 | Pin 2 | S2 y S4 |
+| Digital 4 | Pin 7 | E1 y E3; S1 y S3 |
+| Digital 5 | Pin 4 | E1 y E2; S1 y S2 |
+| Digital 6 | Pin 4 | E3 y E4; S3 y S4 |
+| Digital 7 | Pin 6 | E1 y E2; S1 y S2 |
+| Digital 8 | Pin 6 | E3 y E4; S3 y S4 |
+| Digital 9 | Pin 7 | E2 y E4; S2 y S4 |
+| Digital 10 | Pin 3 | S1 |
+| Digital 11 | Pin 3 | S2 |
+| Digital 12 | Pin 3 | S3 |
+| Digital 13 | Pin 3 | S4 |
 
-| Alimentación | Conectores y pines |
-|---------------------|-------------------:|
-| 5 Vcc | Pin 8 en todos los conectores |
-| GND | Pin 1 en todos los conectores |
+| Entradas/Salidas Digitales | Ficha RJ45 | Puerto EDA |
+|---------------------|-------------------|-----------:|
+| 5 Vcc | Pin 8 | todos los conectores |
+| GND | Pin 1 | todos los conectores |
 
 ## Distribución de las señales en los cables
 
