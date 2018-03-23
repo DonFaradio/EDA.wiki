@@ -32,9 +32,7 @@ La información detallada a continuación está basada en la norma ethernet EIA/
 | 6 | Verde | Naranja |
 | 7 | Blanco/Marrón | Blanco/Marrón |
 | 8 | Marron | Marrón |
-
-![TIA568B](https://github.com/DonFaradio/EDA/blob/master/Imagenes/TIA568B.png) 
-![TIA568A](https://github.com/DonFaradio/EDA/blob/master/Imagenes/TIA568A.png)
+|   | <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/TIA568B.png" width="250"/> | <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/TIA568A.png" width="250"/> |
 
 A continuación encontraremos la disposición de entradas y salidas de EDA.
 
