@@ -19,7 +19,7 @@ Por ejemplo:
 
 En el sistema EDA, los distintos **componentes** vienen integrados con una caja de instalación tipo RJ45 estándar para facilitar su conexión:
 
-<p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_MOTOR.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_LED.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_SERVO.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_SENSOR.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_PULSADOR.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_POTE.jpg" width="150"/></p>
+<p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_MOTOR.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_LED.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_SERVO.jpg" width="150"/></p> <p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_SENSOR.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_PULSADOR.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_POTE.jpg" width="150"/></p>
 
 Los componentes ejemplificados en la presente documentación sirven como referencia; pueden integrarse a EDA todo tipo de componentes adicionales:
 
@@ -43,7 +43,7 @@ Por ejemplo:
 
 En ese sentido, si bien el control de un motor y el de una calesita es el mismo, resulta diferente la percepción del problema por parte de los alumnos a la hora de encarar las actividades:
 
-<p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_MOVIL.jpg" width="200"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_CALESITA.jpg" width="200"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_GRIPPER.jpg" width="200"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_CINTA.jpg" width="200"/></p>
+<p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_MOVIL.jpg" width="200"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_CALESITA.jpg" width="200"/></p><p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_GRIPPER.jpg" width="200"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_CINTA.jpg" width="200"/></p>
 
 En otras palabras, una calesita y una cinta transportadora son percibidas como **dispositivos** diferenciados, a pesar de estar compuestas eléctricamente por el mismo **componente** motor.
 
@@ -60,7 +60,7 @@ Por ejemplo:
 
 A continuación podemos apreciar el ejemplo de un **sistema** estación de peaje que integra, como **dispositivos**, un vehículo (basado en un **componente** motor), una barrera (basada en un servo), una luz roja, una verde, y dos sensores magnéticos.
 
-<p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/SIST_peaje1.jpg" height="250"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/SIST_peaje2.jpg" height="250"/></p>
+<p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/SIST_peaje1.jpg" height="250"/></p><p align=center> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/SIST_peaje2.jpg" height="250"/></p>
 
 Uno de los sensores tiene por función detectar la llegada del vehículo a la barrera (situación que se ilustra en la primer foto) y el otro, la de detectar el pasaje completo del vehículo por la barrera lo que se puede observar en la segunda.
 
