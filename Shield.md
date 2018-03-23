@@ -38,7 +38,7 @@ La información detallada a continuación está basada en la norma ethernet EIA/
 
 A continuación encontraremos la disposición de entradas y salidas de EDA.
 
-![Pinout entradas](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Pinout_Entradas.png)
+![PCB_4](https://github.com/DonFaradio/EDA/blob/master/Imagenes/PCB_4.jpg)
 
 ## ¿Dónde están los pines?
 
