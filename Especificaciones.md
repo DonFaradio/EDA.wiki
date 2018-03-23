@@ -6,15 +6,21 @@ EDA tiene como objetivo suministrar al usuario una plataforma didáctica fácil 
 
 ## Circuito impreso
 
+![PCB_1](https://github.com/DonFaradio/EDA/blob/master/Imagenes/PCB_1.jpg)
+
 El circuito impreso es un diseño de dos capas, fabricado en un proveedor de PCB estándar de la industria. Puede ser solicitado a mayoristas nacionales o extranjeros, y el costo por unidad es inversamente proporcional a la cantidad de unidades a fabricar (el mínimo que realizan los proveedores locales es de 10 unidades).
 
 Completamente ensamblado cumple la función de “shield” de la placa Arduino, y permite agregar un opcional de Puente H para manejar motores de mayor consumo. En caso de no ser necesaria, puede anularse dicha funcionalidad por medio de jumpers.
+
+![PCB_2](https://github.com/DonFaradio/EDA/blob/master/Imagenes/PCB_2.jpg)
 
 El circuito tiene cuatro entradas y cuatro salidas del tipo RJ45, con una disposición de contactos detallada en la sección “Conectores” de este documento.
 
 La alimentación de la interfaz se puede realizar a través del conector USB del Arduino (en caso de no utilizar Puente H) o a través del conector Vin del Arduino con una fuente o batería de 9-12Vcc (en caso de utilizar Puente H).
 
 ## Gabinete
+
+![Gabinete_1](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Gabinete_1.jpg)
 
 El gabinete es un diseño compuesto por tres pares de tapas de acrílico de 5mm que se ensamblan de manera encastrable, sin necesidad de tornillería.
 
@@ -27,7 +33,6 @@ ethernet, con fichas RJ-45 de 8 contactos. La norma detallada es eléctricamente
 con los cables y conectores de red tipo ethernet disponibles en el mercado.
 
 ### Conector RJ45
-
 
 | PIN |    SEÑAL    |
 |-----|------------:|
