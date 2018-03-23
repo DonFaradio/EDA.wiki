@@ -45,7 +45,7 @@ En ese sentido, si bien el control de un motor y el de una calesita es el mismo,
 
 <p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_MOVIL.jpg" width="200"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_CALESITA.jpg" width="200"/></p><p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_GRIPPER.jpg" width="200"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_CINTA.jpg" width="200"/></p>
 
-En otras palabras, una calesita y una cinta transportadora son percibidas como **dispositivos** diferenciados, a pesar de estar compuestas eléctricamente por el mismo **componente** motor.
+En otras palabras, una calesita y una cinta transportadora son percibidas como **dispositivos** diferenciados, a pesar de estar integradas por el mismo **componente** motor.
 
 ## Sistemas
 
