@@ -94,5 +94,3 @@ Por ejemplo, si conectásemos un LED simple a la primer salida de EDA, de la sig
 Estaríamos realizando el siguiente circuito:
 
 ![Pinout LED](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Pinout_LED.png)
-
-(documento original en [Google Drive](https://drive.google.com/drive/folders/1wcqcD8GU1iFBlDPcdIDM6Jt9FgfWZ0di))
