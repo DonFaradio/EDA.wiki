@@ -6,9 +6,27 @@ Con niveles de integración, nos referimos a diversos niveles de organización d
 
 ## Componentes
 
-Podemos comenzar por citar el nivel de organización más bajo, llamado **componente**. Es el caso de los motores, LEDs, servos y sensores de distintos tipos tales como pulsadores, sensores, y potenciométricos.
+Podemos comenzar por citar el nivel de organización más bajo, llamado **componente**. Son los bloques mímimos que cumplen funciones básicas de entrada y salida en el sistema EDA.
 
-En el sistema EDA, los distintos componentes vienen integrados con una caja de instalación tipo RJ45 estándar para facilitar su conexión. Los componentes ejemplificados en la presente documentación sirven como referencia; pueden integrarse a EDA todo tipo de componentes adicionales: pantallas, sensores táctiles, relés, solenoides, etc.
+Por ejemplo:
+
+* Motores
+* LEDs
+* Servos
+* Sensores
+* Pulsadores
+* Potenciómetros
+
+En el sistema EDA, los distintos **componentes** vienen integrados con una caja de instalación tipo RJ45 estándar para facilitar su conexión:
+
+<p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_MOTOR.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_LED.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_SERVO.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_SENSOR.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_PULSADOR.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_POTE.jpg" width="150"/></p>
+
+Los componentes ejemplificados en la presente documentación sirven como referencia; pueden integrarse a EDA todo tipo de componentes adicionales:
+
+* Pantallas
+* Sensores táctiles
+* Relés
+* Solenoides
 
 ## Dispositivos
 
@@ -23,7 +41,11 @@ Por ejemplo:
 * Grippers
 * Cintas transportadoras
 
-En ese sentido, si bien el control de un motor y el de una calesita es el mismo, resulta diferente la percepción del problema por parte de los alumnos a la hora de encarar las actividades. En otras palabras, una calesita y una cinta transportadora son percibidas como **dispositivos** diferenciados, a pesar de estar compuestas eléctricamente por el mismo **componente** motor.
+En ese sentido, si bien el control de un motor y el de una calesita es el mismo, resulta diferente la percepción del problema por parte de los alumnos a la hora de encarar las actividades:
+
+<p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_MOVIL.jpg" width="200"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_CALESITA.jpg" width="200"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_GRIPPER.jpg" width="200"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_CINTA.jpg" width="200"/></p>
+
+En otras palabras, una calesita y una cinta transportadora son percibidas como **dispositivos** diferenciados, a pesar de estar compuestas eléctricamente por el mismo **componente** motor.
 
 ## Sistemas
 
@@ -36,16 +58,23 @@ Por ejemplo:
 * Paso a nivel (barrera, semáforo y sonido)
 * Juego de un parque de diversiones (calesita, molinete, luces).
 
-En las figuras podemos apreciar el ejemplo de una estación de peaje que integra, como **dispositivos**, un vehículo (basado en un motor), una barrera (basada en un servo), una luz roja, una verde, y dos sensores magnéticos. Uno de los sensores tiene por función detectar la llegada del vehículo a la barrera (situación que se ilustra en la figura superior) y el otro, la de detectar el pasaje completo del vehículo por la barrera lo que se puede observar en la foto inferior.   Para facilitar la detección de estos eventos por parte de los sensores, se ha incluido en el vehículo un imán más potente que los convencionales que suelen utilizarse con los sensores magnéticos. 
-Si se desea incluir algún elemento que permita dar cuenta de la acción del conductor (pagar, presentar un ticket frente a un lector, retirar un ticket) para que se habilite la barrera, puede incluirse un pulsador.
+A continuación podemos apreciar el ejemplo de un **sistema** estación de peaje que integra, como **dispositivos**, un vehículo (basado en un **componente** motor), una barrera (basada en un servo), una luz roja, una verde, y dos sensores magnéticos.
 
-Tal como mencionamos en otros documentos, este tipo de sistemas puede plantearse como un objetivo de llegada a modo de proyecto o como punto de partida para que, a partir del análisis de un sistema “complejo” pueda  identificarse la estructura de dicho sistema y reconocer los distintos elementos para comenzar el abordaje de cada uno de ellos.
+<p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/SIST_peaje1.jpg" height="250"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/SIST_peaje2.jpg" height="250"/></p>
+
+Uno de los sensores tiene por función detectar la llegada del vehículo a la barrera (situación que se ilustra en la primer foto) y el otro, la de detectar el pasaje completo del vehículo por la barrera lo que se puede observar en la segunda.
+
+Para facilitar la detección de estos eventos por parte de los **componentes** sensores, se ha incluido en el **dispositivo** vehículo un imán más potente que los convencionales que suelen utilizarse con los sensores magnéticos.
+
+Si se desea incluir algún elemento que permita dar cuenta de la acción del conductor (pagar, presentar un ticket frente a un lector, retirar un ticket) para que se habilite la barrera, puede incluirse un **componente** pulsador.
+
+## Jerarquías
+
+Tal como mencionamos en otros documentos, este tipo de sistemas puede plantearse como un objetivo de llegada a modo de proyecto o como punto de partida para que, a partir del análisis de un sistema “complejo” pueda identificarse la estructura de dicho sistema y reconocer los distintos elementos para comenzar el abordaje de cada uno de ellos.
 
 En base a concebir esta manera de analizar la integración de los sistemas, se puede ir construyendo una manera de representar dicha organización por medio de lo que podemos denominar “diagramas jerárquicos”. 
 
-|Sistema|Dispositivo|Accesorio|
-|---|---|---|
-|
+<p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/SIST_Jerarquias1.svg"/></p>
 
 En correlación con los niveles de integración de los sistemas a nivel de “hardware”, es posible también hablar de niveles de integración en el software. 
 
