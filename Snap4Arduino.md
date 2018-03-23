@@ -1,6 +1,6 @@
 # Snap4Arduino
 
-Luego de probar diversas alternativas, para trabajar en clase hemos decidido avanzar con la utilización de [Snap4Arduino](http://snap4arduino.rocks/). Esto se debe a diversos motivos:
+Para la plataforma EDA, hemos decidido estandarizar el trabajo de programación utilizando la plataforma [Snap4Arduino](http://snap4arduino.rocks/). Esto se debe a diversos motivos:
 
 * Entorno completamente gráfico de desarrollo
 * Sistema modular (bloques exportables)
