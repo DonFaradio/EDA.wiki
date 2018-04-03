@@ -28,4 +28,4 @@
 2. [Notas docentes](https://github.com/DonFaradio/EDA/wiki/Notas-docentes)
    1. [Niveles de abordaje de la Robótica en la escuela](https://github.com/DonFaradio/EDA/wiki/Niveles-de-abordaje-de-la-Rob%C3%B3tica-en-la-escuela)
    2. [Modalidad de trabajo y posibles secuencias de Robótica en el aula](https://github.com/DonFaradio/EDA/wiki/Modalidad-de-trabajo-y-posibles-secuencias-de-Rob%C3%B3tica-en-el-aula)
-   3. [Tutoriales, Guías, Proyectos, Desafíos](https://drive.google.com/open?id=1sLIfqsX9uyH8UNS-Pfao8iDby7LuZHkZ_HThUqfgxKU)
+   3. [Tutoriales, Guías, Proyectos, Desafíos](https://github.com/DonFaradio/EDA/wiki/Tutoriales,-gu%C3%ADas,-proyectos-y-desaf%C3%ADos)
