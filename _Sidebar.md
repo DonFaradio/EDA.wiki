@@ -27,5 +27,5 @@
    7. [Luces titilantes](https://drive.google.com/open?id=1TPEDaBm7z0ZBsBoiDNGWhDaQTB0MvjaV)
 2. [Notas docentes](https://github.com/DonFaradio/EDA/wiki/Notas-docentes)
    1. [Niveles de abordaje de la Robótica en la escuela](https://github.com/DonFaradio/EDA/wiki/Niveles-de-abordaje-de-la-Rob%C3%B3tica-en-la-escuela)
-   2. [Modalidad de trabajo y posibles secuencias de Robótica en el aula](https://docs.google.com/document/d/13rwHH-LCZN6f5mXF-LnhEXMXxTIH1_Ga6L5MpVPvvaM/edit?usp=sharing)
+   2. [Modalidad de trabajo y posibles secuencias de Robótica en el aula](https://github.com/DonFaradio/EDA/wiki/Modalidad-de-trabajo-y-posibles-secuencias-de-Rob%C3%B3tica-en-el-aula)
    3. [Tutoriales, Guías, Proyectos, Desafíos](https://drive.google.com/open?id=1sLIfqsX9uyH8UNS-Pfao8iDby7LuZHkZ_HThUqfgxKU)
