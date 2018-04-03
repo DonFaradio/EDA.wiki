@@ -7,7 +7,8 @@ Primeramente, es importante destacar que, a pesar de que es posible reconocer di
 Por otra parte, cabe aclarar que, si bien el tratamiento de estos temas es independiente del lenguaje de programación que se decida utilizar, muchos de los ejemplos que se citan y las indicaciones presentes en guías y notas para docentes, se basan en el lenguaje SλA (Snap for Arduino) pero pueden implementarse de manera similar en diversos lenguajes.
 
 
-#Artículos originales
+## Artículos originales
+
 En la actualidad estamos migrando los contenidos pedagógicos de nuestra antigua plataforma basada en Google Drive al formato actual basado en wiki. Mientras tanto, es posible acceder a los documentos aquí:
 
 
