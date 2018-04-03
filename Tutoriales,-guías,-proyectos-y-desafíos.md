@@ -1,6 +1,6 @@
 # Tutoriales, guías, proyectos y desafíos.
 
-En función de los criterios expuestos en los documentos [Niveles de abordaje de la Robótica en la escuela](https://github.com/DonFaradio/EDA/wiki/Niveles-de-abordaje-de-la-Rob%C3%B3tica-en-la-escuela) y [Modalidad de trabajo y posibles secuencias de Robótica en el aula] (https://github.com/DonFaradio/EDA/wiki/Modalidad-de-trabajo-y-posibles-secuencias-de-Rob%C3%B3tica-en-el-aula), en el conjunto de actividades y guías para los alumnos disponibles en esta colección, se han desarrollado diversos tipos de documentos que presentamos a continuación.
+En función de los criterios expuestos en los documentos [Niveles de abordaje de la Robótica en la escuela](https://github.com/DonFaradio/EDA/wiki/Niveles-de-abordaje-de-la-Rob%C3%B3tica-en-la-escuela) y [Modalidad de trabajo y posibles secuencias de Robótica en el aula](https://github.com/DonFaradio/EDA/wiki/Modalidad-de-trabajo-y-posibles-secuencias-de-Rob%C3%B3tica-en-el-aula), en el conjunto de actividades y guías para los alumnos disponibles en esta colección, se han desarrollado diversos tipos de documentos que presentamos a continuación.
 
 Cabe aclarar nuevamente que, si bien el tratamiento de estos temas es independiente del lenguaje de programación que se decida utilizar, muchos de los ejemplos que se citan y las indicaciones presentes en guías y notas para docentes, se basan en el lenguaje **SλA** (Snap for Arduino) pero pueden implementarse de manera similar en diversos lenguajes.
 
@@ -12,7 +12,7 @@ Como ejemplo de esto podemos citar los documentos
 * _Importar bloques EDA44_
 
 ### Tutoriales para acercamiento inicial.
-Con una modalidad de “**exploración guiada**”, facilitan la toma de contacto por un lado, con las primeras instrucciones de activación y desactivación de las salidas y por otro, con conceptos asociados al control manual (ver documento [Modalidad de trabajo y posibles secuencias de Robótica en el aula] (https://github.com/DonFaradio/EDA/wiki/Modalidad-de-trabajo-y-posibles-secuencias-de-Rob%C3%B3tica-en-el-aula))
+Con una modalidad de “**exploración guiada**”, facilitan la toma de contacto por un lado, con las primeras instrucciones de activación y desactivación de las salidas y por otro, con conceptos asociados al control manual (ver documento [Modalidad de trabajo y posibles secuencias de Robótica en el aula](https://github.com/DonFaradio/EDA/wiki/Modalidad-de-trabajo-y-posibles-secuencias-de-Rob%C3%B3tica-en-el-aula))
 Como ejemplo de esto podemos citar los documentos:
 * _Control manual de un LED con EDA44_
 * _Control manual de un motor_
