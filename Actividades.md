@@ -10,7 +10,7 @@ iii. [Control manual de un LED](https://github.com/DonFaradio/EDA/wiki/Control-m
 
 iv. [Control manual de un Motor](https://github.com/DonFaradio/EDA/wiki/Control-manual-de-un-motor)
 
-v. [Primer programa completo con EDA](https://drive.google.com/open?id=1kPGDdHJVYH7MsaujxMZ7xDsPfbKLs6Co)
+v. [Primer programa completo con EDA](https://github.com/DonFaradio/EDA/wiki/Un-primer-programa)
 
 vi. [Control con sensores](https://drive.google.com/open?id=11YkKw7MEacOcFFUW1JjUSs-62PahyxRq)
 
