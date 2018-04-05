@@ -18,7 +18,7 @@
 
 **Courseware**
 1. [Actividades](https://github.com/DonFaradio/EDA/wiki/Actividades)
-   1. [Inicio de S4A](https://drive.google.com/open?id=1C4fM6BTTiKs4TbnxCXCOeBRqMRYUNnzY)
+   1. [Inicio de S4A](https://github.com/DonFaradio/EDA/wiki/Inicio-de-Snap4Arduino)
    2. [Importar bloques](https://drive.google.com/open?id=1Bu82lbV5dWJYJdOfaRvegz7zbm00bnHp)
    3. [Control manual de un LED](https://drive.google.com/open?id=1RKTRt-j29vFCNmuyl-uUOQXpxTZRiVzM)
    4. [Control manual de un Motor](https://drive.google.com/open?id=1lq1yv3q1KiAvsAg6uB8rhXY3Dtc-Ix4V)
