@@ -4,11 +4,11 @@ En la actualidad estamos migrando los contenidos pedagógicos de nuestra antigua
 
 i. [Inicio de S4A](https://github.com/DonFaradio/EDA/wiki/Inicio-de-Snap4Arduino)
 
-ii. [Importar bloques](https://drive.google.com/open?id=1Bu82lbV5dWJYJdOfaRvegz7zbm00bnHp)
+ii. [Importar bloques](https://github.com/DonFaradio/EDA/wiki/Importar-bloques-EDA-44)
 
-iii. [Control manual de un LED](https://drive.google.com/open?id=1RKTRt-j29vFCNmuyl-uUOQXpxTZRiVzM)
+iii. [Control manual de un LED](https://github.com/DonFaradio/EDA/wiki/Control-manual-de-un-LED)
 
-iv. [Control manual de un Motor](https://drive.google.com/open?id=1lq1yv3q1KiAvsAg6uB8rhXY3Dtc-Ix4V)
+iv. [Control manual de un Motor](https://github.com/DonFaradio/EDA/wiki/Control-manual-de-un-motor)
 
 v. [Primer programa completo con EDA](https://drive.google.com/open?id=1kPGDdHJVYH7MsaujxMZ7xDsPfbKLs6Co)
 
