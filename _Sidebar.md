@@ -24,7 +24,7 @@
    4. [Control manual de un Motor](https://github.com/DonFaradio/EDA/wiki/Control-manual-de-un-motor)
    5. [Primer programa completo con EDA](https://github.com/DonFaradio/EDA/wiki/Un-primer-programa)
    6. [Control con sensores](https://github.com/DonFaradio/EDA/wiki/Actividad:-control-con-sensores)
-   7. [Luces titilantes](https://drive.google.com/open?id=1TPEDaBm7z0ZBsBoiDNGWhDaQTB0MvjaV)
+   7. [Luces titilantes](https://github.com/DonFaradio/EDA/wiki/Actividad:-luces-titilantes)
 2. [Notas docentes](https://github.com/DonFaradio/EDA/wiki/Notas-docentes)
    1. [Niveles de abordaje de la Robótica en la escuela](https://github.com/DonFaradio/EDA/wiki/Niveles-de-abordaje-de-la-Rob%C3%B3tica-en-la-escuela)
    2. [Modalidad de trabajo y posibles secuencias de Robótica en el aula](https://github.com/DonFaradio/EDA/wiki/Modalidad-de-trabajo-y-posibles-secuencias-de-Rob%C3%B3tica-en-el-aula)
