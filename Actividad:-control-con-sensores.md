@@ -33,9 +33,9 @@ En base a esta información, te proponemos que, conectando este vehículo a la i
 
 Te puede convenir poner un sensor magnético en cada extremo (cada “estación”) y un imán en el auto.
 
-¿Cómo es el programa que hiciste para controlar el auto?
+_¿Cómo es el programa que hiciste para controlar el auto?_
 
-Dibujá cómo es el sistema del auto con los sensores.
+_Dibujá cómo es el sistema del auto con los sensores._
 
 
 ## Actividad: Luz de “marcha atrás”
