@@ -1,6 +1,7 @@
 # Actividades
 
-En la actualidad estamos migrando los contenidos pedagógicos de nuestra antigua plataforma basada en Google Drive al formato actual basado en wiki. Mientras tanto, es posible acceder a los documentos relacionados:
+En la presente sección se presentan algunas actividades introductorias que permiten comprender el método de trabajo con la interface EDA44.
+Para finalizar se presentan dos actividades modelo como ejemplo para el trabajo de alumnos en el aula. Las mismas presentan objetivos a cumplir y dan el espacio para generar reflexiones sobre los aspectos trabajados.
 
 i. [Inicio de S4A](https://github.com/DonFaradio/EDA/wiki/Inicio-de-Snap4Arduino)
 
@@ -12,6 +13,8 @@ iv. [Control manual de un Motor](https://github.com/DonFaradio/EDA/wiki/Control-
 
 v. [Primer programa completo con EDA](https://github.com/DonFaradio/EDA/wiki/Un-primer-programa)
 
-vi. [Control con sensores](https://drive.google.com/open?id=11YkKw7MEacOcFFUW1JjUSs-62PahyxRq)
+Actividades modelo para el aula:
 
-vii. [Luces titilantes](https://drive.google.com/open?id=1TPEDaBm7z0ZBsBoiDNGWhDaQTB0MvjaV)
+vi. [Control con sensores](https://github.com/DonFaradio/EDA/wiki/Actividad:-control-con-sensores)
+
+vii. [Luces titilantes](https://github.com/DonFaradio/EDA/wiki/Actividad:-luces-titilantes)
