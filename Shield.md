@@ -49,7 +49,7 @@ Si uno desea realizar un proyecto utilizando las l√≠neas de entrada salida anal√
 | Analog 2 | Pin 5 | S3 |
 | Analog 3 | Pin 5 | S4 |
 | Analog 4 | Pin 2 | E1 y E3 |
-| Analog 4 | Pin 2 | E2 y E4 |
+| Analog 5 | Pin 2 | E2 y E4 |
 
 | Entradas/Salidas Digitales | Ficha RJ45 | Puertos EDA |
 |---------------------|-------------------|-----------:|
