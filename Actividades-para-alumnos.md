@@ -1,5 +1,3 @@
-# Actividades
-
 En la presente sección se presentan algunas actividades introductorias que permiten comprender el método de trabajo con la interface EDA44.
 Para finalizar se presentan dos actividades modelo como ejemplo para el trabajo de alumnos en el aula. Las mismas presentan objetivos a cumplir y dan el espacio para generar reflexiones sobre los aspectos trabajados.
 
