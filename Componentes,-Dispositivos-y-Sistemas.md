@@ -1,5 +1,3 @@
-# Componentes, Dispositivos y Sistemas
-
 El sistema EDA está pensado para ser utilizado en distintos niveles de integración y complejidad. 
 
 Con niveles de integración, nos referimos a diversos niveles de organización de los **sistemas** que se pueden diseñar y construir o analizar para las distintas actividades pedagógicas. 
