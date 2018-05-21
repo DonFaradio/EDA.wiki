@@ -5,13 +5,3 @@ Presentamos a continuación un conjunto de propuestas orientadas al tratamiento 
 Primeramente, es importante destacar que, a pesar de que es posible reconocer diversos niveles de abordaje de estas temáticas en la escuela (como se detalla en el artículo [Niveles de abordaje de la robótica en la escuela](https://github.com/DonFaradio/EDA/wiki/Niveles-de-abordaje-de-la-Rob%C3%B3tica-en-la-escuela)), centraremos nuestra atención en propuestas que pueden ser abordadas, con pequeños ajustes, por alumnos de últimos años de escuela primaria y primeros años de secundaria (técnica o no). 
 
 Por otra parte, cabe aclarar que, si bien el tratamiento de estos temas es independiente del lenguaje de programación que se decida utilizar, muchos de los ejemplos que se citan y las indicaciones presentes en guías y notas para docentes, se basan en el lenguaje SλA (Snap for Arduino) pero pueden implementarse de manera similar en diversos lenguajes.
-
-
-## Artículos originales
-
-En la actualidad estamos migrando los contenidos pedagógicos de nuestra antigua plataforma basada en Google Drive al formato actual basado en wiki. Mientras tanto, es posible acceder a los documentos aquí:
-
-
-
-[Posibles secuencias de Robótica en el aula](https://drive.google.com/open?id=1tsVpdwJ0Wf541ZdYPAEiq_DP3Khvc5dtaSylQFhj_rI)
-
