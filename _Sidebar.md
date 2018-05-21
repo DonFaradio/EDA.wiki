@@ -17,7 +17,7 @@
 4. [Puredata](https://github.com/DonFaradio/EDA/wiki/Puredata)
 
 **Documentación Didáctica**
-1. [Actividades](https://github.com/DonFaradio/EDA/wiki/Actividades)
+1. [Actividades para alumnos](https://github.com/DonFaradio/EDA/wiki/Actividades-para-alumnos)
    1. [Inicio de S4A](https://github.com/DonFaradio/EDA/wiki/Inicio-de-Snap4Arduino)
    2. [Importar bloques](https://github.com/DonFaradio/EDA/wiki/Importar-bloques-EDA-44)
    3. [Control manual de un LED](https://github.com/DonFaradio/EDA/wiki/Control-manual-de-un-LED)
