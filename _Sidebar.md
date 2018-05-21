@@ -8,7 +8,7 @@
 **Hardware**
 1. [Especificaciones técnicas](https://github.com/DonFaradio/EDA/wiki/Especificaciones)
 2. [Shield](https://github.com/DonFaradio/EDA/wiki/Shield)
-3. [Componentes](https://github.com/DonFaradio/EDA/wiki/Componentes)
+3. [Componentes, dispositivos y sistemas](https://github.com/DonFaradio/EDA/wiki/Componentes,-Dispositivos-y-Sistemas)
 
 **Software**
 1. [Snap4Arduino](https://github.com/DonFaradio/EDA/wiki/Snap4Arduino)
