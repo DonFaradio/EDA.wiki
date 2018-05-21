@@ -27,6 +27,6 @@
    7. [Luces titilantes](https://github.com/DonFaradio/EDA/wiki/Actividad:-luces-titilantes)
 2. [Notas docentes](https://github.com/DonFaradio/EDA/wiki/Notas-docentes)
    1. [La robótica en la Escuela](https://github.com/DonFaradio/EDA/wiki/La-rob%C3%B3tica-en-la-Escuela)
-   2. [Modalidad de trabajo y posibles secuencias de Robótica en el aula](https://github.com/DonFaradio/EDA/wiki/Modalidad-de-trabajo-y-posibles-secuencias-de-Rob%C3%B3tica-en-el-aula)
+   2. [La robótica en el Aula](https://github.com/DonFaradio/EDA/wiki/La-rob%C3%B3tica-en-el-Aula)
    3. [Tutoriales, Guías, Proyectos, Desafíos](https://github.com/DonFaradio/EDA/wiki/Tutoriales,-gu%C3%ADas,-proyectos-y-desaf%C3%ADos)
 3. [Videos](https://github.com/DonFaradio/EDA/wiki/Videos)
