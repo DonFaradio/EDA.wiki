@@ -1,6 +1,6 @@
-En función de los criterios expuestos en los documentos [La robótica en la Escuela](https://github.com/DonFaradio/EDA/wiki/La-rob%C3%B3tica-en-la-Escuela) y [La robótica en el Aula](https://github.com/DonFaradio/EDA/wiki/La-rob%C3%B3tica-en-el-Aula), en el conjunto de actividades y guías para los alumnos disponibles en esta colección, se han desarrollado diversos tipos de documentos que presentamos a continuación.
+En función de los criterios expuestos en los documentos [La robótica en la Escuela](https://github.com/DonFaradio/EDA/wiki/La-rob%C3%B3tica-en-la-Escuela) y [La robótica en el Aula](https://github.com/DonFaradio/EDA/wiki/La-rob%C3%B3tica-en-el-Aula), en el conjunto de actividades y guías para los alumnos disponibles en esta colección se han desarrollado diversos tipos de documentos que presentamos a continuación.
 
-Cabe aclarar nuevamente que, si bien el tratamiento de estos temas es independiente del lenguaje de programación que se decida utilizar, muchos de los ejemplos que se citan y las indicaciones presentes en guías y notas para docentes, se basan en el lenguaje **SλA** (Snap for Arduino) pero pueden implementarse de manera similar en diversos lenguajes.
+Cabe aclarar nuevamente que, si bien el tratamiento de estos temas es independiente del lenguaje de programación que se decida utilizar, muchos de los ejemplos que se citan y las indicaciones presentes en guías y notas para docentes se basan en el lenguaje **SλA** (Snap for Arduino) pero pueden implementarse de manera similar en diversos lenguajes.
 
 
 ### Tutoriales para la preparación del sistema de conexionado y el entorno de programación. 
