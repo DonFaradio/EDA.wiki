@@ -10,7 +10,7 @@ Como ejemplo de esto podemos citar los documentos
 * [Importar bloques EDA44](https://github.com/DonFaradio/EDA/wiki/Importar-bloques-EDA-44)
 
 ### Tutoriales para acercamiento inicial.
-Con una modalidad de “**exploración guiada**”, facilitan la toma de contacto por un lado, con las primeras instrucciones de activación y desactivación de las salidas y por otro, con conceptos asociados al control manual (ver documento [Modalidad de trabajo y posibles secuencias de Robótica en el aula](https://github.com/DonFaradio/EDA/wiki/Modalidad-de-trabajo-y-posibles-secuencias-de-Rob%C3%B3tica-en-el-aula))
+Con una modalidad de “**exploración guiada**”, facilitan la toma de contacto por un lado, con las primeras instrucciones de activación y desactivación de las salidas y por otro, con conceptos asociados al control manual (ver documento [La robótica en el Aula](https://github.com/DonFaradio/EDA/wiki/La-rob%C3%B3tica-en-el-Aula))
 Como ejemplo de esto podemos citar los documentos:
 * [Control manual de un LED con EDA44](https://github.com/DonFaradio/EDA/wiki/Control-manual-de-un-LED)
 * [Control manual de un motor](https://github.com/DonFaradio/EDA/wiki/Control-manual-de-un-motor)
