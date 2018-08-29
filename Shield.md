@@ -22,17 +22,17 @@ El puente H, a su vez, interviene en EDA en la siguiente manera:
 
 La información detallada a continuación está basada en la norma ethernet EIA/TIA-568-B, que es la más utilizada en el ambiente de la informática y las comunicaciones. En caso de disponer de cables con la norma EIA/TIA-568-A, debemos convertir la información basándonos en la siguiente tabla:
 
-| Conector | 568B (EDA) | 568A (otros) |
+| Conector | 568B (EDA) | Caja RJ45 EDA |
 |----------|:----------:|:------------:|
-| 1 | Blanco/Naranja | Blanco/Verde |
-| 2 | Naranja | Verde |
-| 3 | Blanco/Verde | Blanco/Naranja |
-| 4 | Azul | Azul |
-| 5 | Blanco/Azul | Blanco/Azul |
-| 6 | Verde | Naranja |
-| 7 | Blanco/Marrón | Blanco/Marrón |
-| 8 | Marron | Marrón |
-|   | <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/TIA568B.png" width="250"/> | <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/TIA568A.png" width="250"/> |
+| 1 (GND) | Blanco/Naranja | Azul |
+| 2 (Ain) | Naranja | Naranja |
+| 3 (Dout) | Blanco/Verde | Negro |
+| 4 (Motor+) | Azul | Rojo |
+| 5 (Ain) | Blanco/Azul | Verde |
+| 6 (Motor-) | Verde | Amarillo |
+| 7 (Servo) | Blanco/Marrón | Marrón |
+| 8 (5V) | Marron | Blanco |
+|   | <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/TIA568B.png" width="250"/> | [<img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/Pinout_Caja.png" width="250"/>](https://github.com/DonFaradio/EDA/wiki/Shield#distribuci%C3%B3n-de-las-se%C3%B1ales-en-las-cajas-rj45) |
 
 A continuación encontraremos la disposición de entradas y salidas de EDA.
 
