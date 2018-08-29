@@ -83,7 +83,7 @@ Cabe aclarar que para que EDA funcione correctamente debemos tener en cuenta que
 
 Para conectar componentes como motores, LEDs, pulsadores, sensores, actuadores, etc. EDA utiliza cajas de instalación RJ45 como la mostrada en la imagen. Allí indica a qué pin de cable ethernet corresponde cada borne y la función o señal de los mismos.
 
-![Pinout Caja RJ45](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Pinout_Caja.png)
+[![Pinout Caja RJ45](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Pinout_Caja.png)](https://raw.githubusercontent.com/DonFaradio/EDA/master/Imagenes/Pinout_Caja.png)
 
 Por ejemplo, si conectásemos un LED simple a la primer salida de EDA, de la siguiente manera:
 
