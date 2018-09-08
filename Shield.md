@@ -4,13 +4,13 @@
 
 La distribución de entradas y salidas está organizada para utilizar la configuración del entorno de desarrollo Snap for Arduino en base al firmware Firmata.
 
-En la siguiente información se podrá notar que, si bien en el impreso del acrílico de la interfase, aparece identificado sólo un conjunto acotado de conexiones, en realidad, en los distintos conectores está disponible la totalidad de las líneas de entrada/salida de la placa Arduino.
+En la siguiente información se podrá notar que en el impreso del PCB y el gabinete de la interfase aparece identificado sólo un conjunto acotado de conexiones. En realidad, en los distintos conectores está disponible la totalidad de las líneas de entrada/salida de la placa Arduino.
 
 ## Estructura
 
-Si bien la distribución de entradas y salidas está organizada para utilizar la configuración del lenguaje de programación Snap for Arduino en base al firmware Firmata, cuando se utilizan otros lenguajes se pueden aprovechar las distintas funciones de las líneas de entrada/salidas convencionales (por ejemplo, PWM en las salidas digitales).
+Si bien la distribución de entradas y salidas está organizada para utilizar la configuración del lenguaje de programación Snap for Arduino en base al firmware Firmata, cuando se utilizan otros lenguajes se pueden aprovechar las distintas funciones de las líneas de entrada/salidas convencionales (por ejemplo, PWM o servo en las salidas digitales).
 
-En función de esto, la estructura general de la placa es la siguiente.
+En función de esto, la estructura general de la placa es la siguiente:
 
 (diagrama de bloques EDA)
 
@@ -18,9 +18,9 @@ El puente H, a su vez, interviene en EDA en la siguiente manera:
 
 ![Pinout Puente H](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Pinout_Puente_H.svg)
 
-## Tabla de asignaciones de señales a las entradas y salidas de la EDA44
+## Tabla de asignaciones de señales a las entradas y salidas de EDA
 
-La información detallada a continuación está basada en la norma ethernet EIA/TIA-568-B, que es la más utilizada en el ambiente de la informática y las comunicaciones. En caso de disponer de cables con la norma EIA/TIA-568-A, debemos convertir la información basándonos en la siguiente tabla:
+La información detallada a continuación está basada en la norma ethernet EIA/TIA-568-B, que es la más utilizada en el ambiente de la informática y las comunicaciones. En la siguiente tabla encontraremos la correlación entre los cables RJ45, los pines de EDA, y las cajas de accesorios:
 
 | Conector | 568B (EDA) | Caja RJ45 EDA |
 |----------|:----------:|:------------:|
@@ -34,7 +34,7 @@ La información detallada a continuación está basada en la norma ethernet EIA/
 | 8 (5V) | Marron | Blanco |
 |   | <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/TIA568B.png" width="250"/> | [<img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/Pinout_Caja.png" width="250"/>](https://github.com/DonFaradio/EDA/wiki/Shield#distribuci%C3%B3n-de-las-se%C3%B1ales-en-las-cajas-rj45) |
 
-A continuación encontraremos la disposición de entradas y salidas de EDA.
+A continuación encontraremos la disposición de entradas y salidas de EDA:
 
 ![PCB_4](https://github.com/DonFaradio/EDA/blob/master/Imagenes/PCB_4.jpg)
 
