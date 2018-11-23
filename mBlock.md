@@ -8,8 +8,14 @@ EDA permite la utilización de [mBlock](http://www.mblock.cc/) (versión 3) como
 * Permite programación en modo autónomo (modo Arduino)
 * Mayor rendimiento que Scratch for Arduino
 
-La extensión EDA para mBlock 3 puede ser descargada desde el administrador de extensiones (en mBlock 3: menú Extensiones>Administrar Extensiones). Recomendamos este método para mantener la extensión actualizada de manera automática.
+mBlock 3 es software libre y gratuito, y está disponible para la descarga en su [sitio web](http://www.mblock.cc/).
 
-Para instalaciones fuera de línea, haciendo clic [aquí](https://raw.githubusercontent.com/DonFaradio/EDA/master/Software/EDA_ext.zip) (botón derecho, Guardar enlace como...) pueden descargar desde este repositorio el archivo de extensión EDA actualizado para importar manualmente en mBlock 3.
+### Extensión EDA para mBlock
+
+Para poder utilizar EDA con mBlock 3, debemos instalar la extensión correspondiente. La misma puede ser descargada desde el administrador de extensiones de la aplicación (menú Extensiones > Administrar Extensiones y buscar "EDA"). Recomendamos este método para que la extensión se mantenga actualizada de manera automática.
+
+### Descargas
+
+Para instalaciones fuera de línea, podemos descargar el archivo de extensión EDA actualizado para importar manualmente en mBlock 3 [aquí](https://raw.githubusercontent.com/DonFaradio/EDA/master/Software/EDA_ext.zip) (botón derecho, Guardar enlace como...).
 
 La extensión está configurada para usar cuatro entradas y salidas fijas, servos convencionales y de rotación continua.
