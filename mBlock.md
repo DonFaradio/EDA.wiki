@@ -1,6 +1,6 @@
 # mBlock
 
-EDA permite la utilización de [mBlock](http://www.mblock.cc/) (versión 3) como entorno de desarrollo. mBlock 3 es un entorno visual de programación basado en Scratch y desarrollado por [Makeblock](http://www.makeblock.com/) para su serie de soluciones de robótica. El uso de mBlock 3 tiene algunas ventajas con respecto a [Snap4Arduino](http://snap4arduino.rocks/):
+EDA permite la utilización de [mBlock](http://www.mblock.cc/) (versión 3) como entorno de desarrollo. mBlock 3 es un entorno visual de programación basado en [Scratch2](http://scratch.mit.edu/) y desarrollado por [Makeblock](http://www.makeblock.com/) para su serie de soluciones de robótica. El uso de mBlock 3 tiene algunas ventajas con respecto a [Snap4Arduino](http://snap4arduino.rocks/):
 
 * Basado en Scratch2
 * Compatible con proyectos .sb2, como los disponibles en la [comunidad de Scratch](http://scratch.mit.edu/explore/)
