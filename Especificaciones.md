@@ -7,7 +7,7 @@ EDA tiene como objetivo suministrar al usuario una plataforma didáctica fácil 
 ## Circuito impreso
 
 ![PCB_1](https://github.com/DonFaradio/EDA/blob/master/Imagenes/PCB_1.jpg)
-![PCB_1](../blob/master/Imagenes/PCB_1.jpg)
+![PCB_1](./blob/master/Imagenes/PCB_1.jpg)
 
 El circuito impreso es un diseño de dos capas. Completamente ensamblado cumple la función de “shield” de la placa Arduino, y permite agregar un opcional de Puente "H" para manejar motores de mayor consumo. En caso de no ser necesario, puede anularse dicha funcionalidad por medio de jumpers.
 
