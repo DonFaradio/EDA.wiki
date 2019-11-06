@@ -16,7 +16,3 @@ Todos los componentes que constituyen EDA se encuentran bajo la licencia GPLv3 d
 * Guías pedagógicas, actividades, tutoriales, modelos de clase, etc.
 
 En este momento aún estamos cargando contenidos relacionados en la presente wiki. Recomendamos visitar este sitio periódicamente para actualizaciones.
-
-# "![DON FARADIO](https://raw.githubusercontent.com/DonFaradio/EDA/master/Imagenes/TIA568B.png)"
-
-# "[Guardar un PDF de esta página](https://gitprint.com/wiki/DonFaradio/EDA/Home.md)"
