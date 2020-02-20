@@ -18,4 +18,4 @@ La extensión está configurada para usar cuatro entradas y salidas fijas, servo
 
 ### Descargas
 
-Para instalaciones fuera de línea, podemos descargar el archivo de extensión EDA actualizado para importar manualmente en mBlock 3 [aquí](https://raw.githubusercontent.com/DonFaradio/EDA/master/Software/EDA_ext.zip) (botón derecho, Guardar enlace como...).
+Para instalaciones fuera de línea, podemos descargar el archivo de extensión EDA actualizado para importar manualmente en mBlock 3 [aquí](https://raw.githubusercontent.com/DonFaradio/EDA/master/Software/EDA 44.zip) (botón derecho, Guardar enlace como...).
