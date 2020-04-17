@@ -17,7 +17,7 @@ Por ejemplo:
 
 En el sistema EDA, los distintos **componentes** vienen integrados con una caja de instalación tipo RJ45 estándar para facilitar su conexión:
 
-<p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_MOTOR.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_LED.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_SERVO.jpg" width="150"/></p> <p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_SENSOR.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_PULSADOR.jpg" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/CAJA_POTE.jpg" width="150"/></p>
+<p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/Hardware/caja_servocont.png" width="180"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/Hardware/caja_servo180.png" width="177"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/Hardware/caja_led.png" width="150"/></p> <p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/Hardware/caja_ldr.png" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/Hardware/caja_pulsador.png" width="150"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/Hardware/caja_pote.png" width="150"/></p>
 
 Los componentes ejemplificados en la presente documentación sirven como referencia; pueden integrarse a EDA todo tipo de componentes adicionales:
 
@@ -41,7 +41,7 @@ Por ejemplo:
 
 En ese sentido, si bien el control de un motor y el de una calesita es el mismo, resulta diferente la percepción del problema por parte de los alumnos a la hora de encarar las actividades:
 
-<p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_MOVIL.jpg" width="200"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_CALESITA.jpg" width="200"/></p><p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_GRIPPER.jpg" width="200"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/DISP_CINTA.jpg" width="200"/></p>
+<p align=center><img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/ArmadoAccesorios/calesita_armada.png" width="200"/> <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/ArmadoAccesorios/gripper_armado.png" width="200"/></p>
 
 En otras palabras, una calesita y una cinta transportadora son percibidas como **dispositivos** diferenciados, a pesar de estar integradas por el mismo **componente** motor.
 
