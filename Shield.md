@@ -32,11 +32,11 @@ La información detallada a continuación está basada en la norma ethernet EIA/
 | 6 (Motor-) | Verde | Amarillo |
 | 7 (Servo) | Blanco/Marrón | Marrón |
 | 8 (5V) | Marron | Blanco |
-|   | <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/TIA568B.png" width="250"/> | [<img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/Pinout_Caja.png" width="250"/>](https://github.com/DonFaradio/EDA/wiki/Shield#distribuci%C3%B3n-de-las-se%C3%B1ales-en-las-cajas-rj45) |
+|   | <img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/TIA568B.png" width="250"/> | [<img src="https://github.com/DonFaradio/EDA/blob/master/Imagenes/Hardware/pinout_caja.png" width="250"/>](https://github.com/DonFaradio/EDA/wiki/Shield#distribuci%C3%B3n-de-las-se%C3%B1ales-en-las-cajas-rj45) |
 
 A continuación encontraremos la disposición de entradas y salidas de EDA:
 
-![PCB_4](https://github.com/DonFaradio/EDA/blob/master/Imagenes/PCB_4.jpg)
+![PCB_4](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Hardware/eda_con_uno.png)
 
 ## ¿Dónde están los pines?
 
@@ -83,12 +83,12 @@ Cabe aclarar que para que EDA funcione correctamente debemos tener en cuenta que
 
 Para conectar componentes como motores, LEDs, pulsadores, sensores, actuadores, etc. EDA utiliza cajas de instalación RJ45 como la mostrada en la imagen. Allí indica a qué pin de cable ethernet corresponde cada borne y la función o señal de los mismos.
 
-[![Pinout Caja RJ45](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Pinout_Caja.png)](https://raw.githubusercontent.com/DonFaradio/EDA/master/Imagenes/Pinout_Caja.png)
+[![Pinout Caja RJ45](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Hardware/pinout_caja.png)](https://raw.githubusercontent.com/DonFaradio/EDA/master/Imagenes/Hardware/pinout_caja.png)
 
 Por ejemplo, si conectásemos un LED simple a la primer salida de EDA, de la siguiente manera:
 
-![Ejemplo LED](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Ejemplo_LED.png)
+![Ejemplo LED](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Hardware/conexion_LED.png)
 
 Estaríamos realizando el siguiente circuito:
 
-![Pinout LED](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Pinout_LED.png)
+![Pinout LED](https://github.com/DonFaradio/EDA/blob/master/Imagenes/Hardware/pinout_led.png)
