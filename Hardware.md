@@ -174,6 +174,7 @@ Por ejemplo, una barrera y un gripper son percibidos como **dispositivos** difer
 En ese sentido, si bien el control de un servo y el de una calesita es el mismo, resulta diferente la percepción del problema por parte de los estudiantes a la hora de encarar las actividades:
 
 <p align=center><img src="https://github.com/DonFaradio/EDA/raw/master/Imagenes/ArmadoAccesorios/calesita_armada.png" width="200"/> <img src="https://github.com/DonFaradio/EDA/raw/master/Imagenes/ArmadoAccesorios/gripper_armado.png" width="200"/></p>
+
 La existencia de estos **accesorios** permiten, junto con los **sensores** y **actuadores**, la concepción de **sistemas** constituidos por diversos **dispositivos** relacionados entre sí. 
 
 Algunos ejemplos:
