@@ -8,25 +8,6 @@
 **[Software](https://github.com/DonFaradio/EDA/wiki/Software)**
 
 **[Guía Docente](https://github.com/DonFaradio/EDA/wiki/GuiaDocente)**
-
-**Introducción**
-1. [Qué es EDA?](https://github.com/DonFaradio/EDA/wiki/QueEsEDA)
-2. [Por qué EDA?](https://github.com/DonFaradio/EDA/wiki/PorQueEDA)
-3. [Licenciamiento](https://github.com/DonFaradio/EDA/wiki/Licenciamiento)
-
-**Hardware**
-1. [Especificaciones técnicas](https://github.com/DonFaradio/EDA/wiki/Especificaciones)
-2. [Shield](https://github.com/DonFaradio/EDA/wiki/Shield)
-3. [Componentes, dispositivos y sistemas](https://github.com/DonFaradio/EDA/wiki/Componentes,-Dispositivos-y-Sistemas)
-
-**Software**
-1. [Snap4Arduino](https://github.com/DonFaradio/EDA/wiki/Snap4Arduino)
-2. [IDE Arduino](https://github.com/DonFaradio/EDA/wiki/IDEArduino)
-3. [Firmata](https://github.com/DonFaradio/EDA/wiki/Firmata)
-4. [mBlock](https://github.com/DonFaradio/EDA/wiki/mBlock)
-5. [Puredata](https://github.com/DonFaradio/EDA/wiki/Puredata)
-
-**Documentación Didáctica**
 1. [Actividades para alumnos](https://github.com/DonFaradio/EDA/wiki/Actividades-para-alumnos)
    1. [Inicio de S4A](https://github.com/DonFaradio/EDA/wiki/Inicio-de-Snap4Arduino)
    2. [Importar bloques](https://github.com/DonFaradio/EDA/wiki/Importar-bloques-EDA-44)
