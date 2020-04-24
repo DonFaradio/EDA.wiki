@@ -2,8 +2,11 @@
 1. [Guía de Inicio Rápido](https://github.com/DonFaradio/EDA/wiki/InicioRapido)
 2. [Contenido del Kit](https://github.com/DonFaradio/EDA/wiki/ContenidoEDA)
 3. [Armado de Accesorios](https://github.com/DonFaradio/EDA/wiki/ArmadoAccesorios)
+
 **[Hardware](https://github.com/DonFaradio/EDA/wiki/Hardware)**
+
 **[Software](https://github.com/DonFaradio/EDA/wiki/Software)**
+
 **[Guía Docente](https://github.com/DonFaradio/EDA/wiki/GuiaDocente)**
 
 **Introducción**
