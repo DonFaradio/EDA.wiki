@@ -123,10 +123,10 @@ Si uno desea realizar un proyecto utilizando las líneas de entrada salida anal�
 
 Por ejemplo, si conectásemos un LED al conector S1 de EDA, de la siguiente manera:
 
-<p align=left><img src=https://github.com/DonFaradio/EDA/raw/master/Imagenes/Hardware/conexion_LED.png width=75% /> </p>
+<p align=center><img src=https://github.com/DonFaradio/EDA/raw/master/Imagenes/Hardware/conexion_LED.png width=75% /> </p>
 Estaríamos realizando el siguiente circuito:
 
-<p align=left><img src=https://github.com/DonFaradio/EDA/raw/master/Imagenes/Hardware/pinout_led.png width=75% /> </p>
+<p align=center><img src=https://github.com/DonFaradio/EDA/raw/master/Imagenes/Hardware/pinout_led.png width=75% /> </p>
 
 
 ### Asignación de puertos de Arduino en los conectores
