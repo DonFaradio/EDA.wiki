@@ -1,10 +1,10 @@
-- **[Principal](https://github.com/DonFaradio/EDA/wiki)**
-  - [Guía de Inicio Rápido](https://github.com/DonFaradio/EDA/wiki/InicioRapido)
-  - [Contenido del Kit](https://github.com/DonFaradio/EDA/wiki/ContenidoEDA)
-  - [Armado de Accesorios](https://github.com/DonFaradio/EDA/wiki/ArmadoAccesorios)
-- **[Hardware](https://github.com/DonFaradio/EDA/wiki/Hardware)**
-- [**Software**](https://github.com/DonFaradio/EDA/wiki/Software)
-- **[Guía Docente](https://github.com/DonFaradio/EDA/wiki/GuiaDocente)**
+**[Principal](https://github.com/DonFaradio/EDA/wiki)**
+1. [Guía de Inicio Rápido](https://github.com/DonFaradio/EDA/wiki/InicioRapido)
+2. [Contenido del Kit](https://github.com/DonFaradio/EDA/wiki/ContenidoEDA)
+3. [Armado de Accesorios](https://github.com/DonFaradio/EDA/wiki/ArmadoAccesorios)
+**[Hardware](https://github.com/DonFaradio/EDA/wiki/Hardware)**
+**[Software](https://github.com/DonFaradio/EDA/wiki/Software)**
+**[Guía Docente](https://github.com/DonFaradio/EDA/wiki/GuiaDocente)**
 
 **Introducción**
 1. [Qué es EDA?](https://github.com/DonFaradio/EDA/wiki/QueEsEDA)
