@@ -17,6 +17,8 @@ EDA está compuesto por:
 
 El shield EDA es un circuito impreso que utiliza placas Arduino UNO para su funcionamiento. El circuito tiene cuatro entradas y cuatro salidas del tipo RJ45. El shield EDA permite agregar un Puente "H" opcional para manejar motores de corriente continua. En caso de no ser necesaria, puede anularse dicha funcionalidad por medio de jumpers.
 
+<p align=left><img src=https://github.com/DonFaradio/EDA/raw/master/Imagenes/Hardware/eda_sin_uno.png width=75% /> </p>
+
 La alimentación del sistema se puede realizar a través del conector USB del Arduino o con una fuente de alimentación o batería de 6-12Vcc.
 
 En el circuito impreso aparece rotulado un conjunto simplificado de conexiones. En realidad, en los distintos conectores está disponible la totalidad de las líneas de entrada/salida de la placa Arduino.
@@ -48,7 +50,6 @@ Actuadores disponibles:
 - Motores de corriente contínua (con puente H opcional)
 
 <p align=center><img src="https://github.com/DonFaradio/EDA/raw/master/Imagenes/Hardware/caja_servocont.png" width="180"/> <img src="https://github.com/DonFaradio/EDA/raw/master/Imagenes/Hardware/caja_servo180.png" width="177"/> <img src="https://github.com/DonFaradio/EDA/raw/master/Imagenes/Hardware/caja_led.png" width="150"/></p> <p align=center><img src="https://github.com/DonFaradio/EDA/raw/master/Imagenes/Hardware/caja_ldr.png" width="150"/> <img src="https://github.com/DonFaradio/EDA/raw/master/Imagenes/Hardware/caja_pulsador.png" width="150"/> <img src="https://github.com/DonFaradio/EDA/raw/master/Imagenes/Hardware/caja_pote.png" width="150"/></p>
-
 Los componentes ejemplificados en la presente documentación sirven como referencia; pueden integrarse a EDA todo tipo de componentes adicionales:
 
 - Pantallas LCD y OLED
@@ -123,10 +124,10 @@ Si uno desea realizar un proyecto utilizando las líneas de entrada salida anal�
 Por ejemplo, si conectásemos un LED al conector S1 de EDA, de la siguiente manera:
 
 <p align=left><img src=https://github.com/DonFaradio/EDA/raw/master/Imagenes/Hardware/conexion_LED.png width=75% /> </p>
-
 Estaríamos realizando el siguiente circuito:
 
 <p align=left><img src=https://github.com/DonFaradio/EDA/raw/master/Imagenes/Hardware/pinout_led.png width=75% /> </p>
+
 
 ### Asignación de puertos de Arduino en los conectores
 
@@ -173,7 +174,6 @@ Por ejemplo, una barrera y un gripper son percibidos como **dispositivos** difer
 En ese sentido, si bien el control de un servo y el de una calesita es el mismo, resulta diferente la percepción del problema por parte de los estudiantes a la hora de encarar las actividades:
 
 <p align=center><img src="https://github.com/DonFaradio/EDA/raw/master/Imagenes/ArmadoAccesorios/calesita_armada.png" width="200"/> <img src="https://github.com/DonFaradio/EDA/raw/master/Imagenes/ArmadoAccesorios/gripper_armado.png" width="200"/></p>
-
 La existencia de estos **accesorios** permiten, junto con los **sensores** y **actuadores**, la concepción de **sistemas** constituidos por diversos **dispositivos** relacionados entre sí. 
 
 Algunos ejemplos:
