@@ -17,7 +17,7 @@ EDA está compuesto por:
 
 El shield EDA es un circuito impreso que utiliza placas Arduino UNO para su funcionamiento. El circuito tiene cuatro entradas y cuatro salidas del tipo RJ45. El shield EDA permite agregar un Puente "H" opcional para manejar motores de corriente continua. En caso de no ser necesaria, puede anularse dicha funcionalidad por medio de jumpers.
 
-<p align=left><img src=https://github.com/DonFaradio/EDA/raw/master/Imagenes/Hardware/eda_sin_uno.png width=75% /> </p>
+<p align=center><img src=https://github.com/DonFaradio/EDA/raw/master/Imagenes/Hardware/eda_sin_uno.png width=75% /> </p>
 
 La alimentación del sistema se puede realizar a través del conector USB del Arduino o con una fuente de alimentación o batería de 6-12Vcc.
 
